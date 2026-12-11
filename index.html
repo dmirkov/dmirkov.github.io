@@ -1,39 +1,94 @@
 <!doctype html>
-<html lang="sr-Latn">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dragan Mirkov</title>
-<meta name="description" content="Dragan Mirkov: merenje u sportu — nastava, nauka i savetovanje o mernoj opremi.">
-<link rel="stylesheet" href="./stil.css?v=ba8b170f">
-<link rel="alternate" hreflang="sr-Latn" href="./">
-<link rel="alternate" hreflang="en" href="en/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Dragan Mirkov: measurement in sport — teaching, research and consulting on measurement equipment.">
+  <title>Dragan Mirkov · local preview</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-<div class="wrap">
-<nav class="glavni"><a class="ime" href="./">Dragan Mirkov</a><div class="desno"><a href="./nastava/">Nastava</a><a href="./nauka/">Nauka</a><a href="./savetovanje/">Savetovanje</a><a href="./o-meni/">O meni</a><a class="jezik" href="en/" hreflang="en" lang="en">English</a></div></nav>
-<main>
-<div class="licni"><p class="siv">Redovni profesor, Fakultet sporta i fizičkog vaspitanja, Univerzitet u Beogradu</p><h1>Dragan Mirkov</h1><div class="licni-telo sa-slikom"><div class="licni-tekst"><p class="misao">Od merenja do odluke u sportu i vežbanju.</p><p class="pojasnjenje">Bavim se svim koracima između mernog uređaja i osobe koja na osnovu rezultata odlučuje: šta uređaj beleži, kako se podaci obrađuju i šta rezultat znači.</p><p class="bio">Diplomirao sam fiziku, magistrirao biofiziku, a doktor sam nauka fizičke kulture (biomehanika i motorna kontrola). Osim u Beogradu, predavao sam na univerzitetima u Hrvatskoj, a kao gostujući profesor biomehanike na Univerzitetu u Gisenu. U istraživanjima sarađujem sa laboratorijama u inostranstvu, a radim i sa kompanijama koje razvijaju ili koriste mernu opremu.</p></div><figure class="portret"><img src="slike/predavanje_oks.jpg" width="1200" height="900" alt="Dragan Mirkov predaje na III sportskom forumu Olimpijskog komiteta Srbije, Beograd, 2025."><figcaption>Foto: Olimpijski komitet Srbije</figcaption></figure></div></div>
-<figure class="anim"><p class="anim-natpis">Sila reakcije podloge u funkciji vremena, u odnosu na težinu tela, pri ustajanju sa stolice, čučnju i skoku sa počučnjem (šematski prikaz).</p><video id="anim" muted playsinline preload="auto" poster="animacije/sts.jpg" src="animacije/sts.mp4" aria-label="Ustajanje sa stolice: model i sila reakcije podloge"></video><figcaption class="izbor"><button type="button" data-k="0" aria-pressed="true">Ustajanje sa stolice</button><button type="button" data-k="1" aria-pressed="false">Čučanj</button><button type="button" data-k="2" aria-pressed="false">Skok sa počučnjem</button></figcaption></figure>
-<div class="kartice"><a class="kartica" href="nastava/"><div class="nz">Nastava</div><p>Materijali i snimci predavanja, vežbe i skupovi podataka za predmete koje predajem na Fakultetu sporta i fizičkog vaspitanja.</p></a><a class="kartica" href="nauka/"><div class="nz">Nauka</div><p>Koliko se merenju može verovati, šta ono otkriva o funkciji mišića posle treninga, zamora ili povrede i kako se koristi za praćenje sposobnosti i oporavka.</p></a><a class="kartica" href="savetovanje/"><div class="nz">Savetovanje</div><p>Merna oprema u svakodnevnom radu: za kompanije koje je razvijaju i za stručnjake koji je koriste u sportu i rehabilitaciji.</p></a></div>
-</main>
-<footer>
-<p>Kontakt: <a href="mailto:dragan.mirkov@fsfv.bg.ac.rs">dragan.mirkov@fsfv.bg.ac.rs</a></p>
-<p>Materijali: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.sr-Latn" rel="license">CC BY-NC-SA 4.0</a>. Materijali smeju da se koriste, dele i prerađuju uz navođenje autora, samo u nekomercijalne svrhe i pod istom licencom.</p>
-<p>Upotreba veštačke inteligencije: autor je vodio izradu sajta i materijala od ideje do gotovog sadržaja — osmislio ih je, postavio pravila pisanja i upotrebe jezika i proverio svaki deo. Kao pomoć su korišćeni Claude Code (Anthropic) i Codex (OpenAI), asistenti zasnovani na veštačkoj inteligenciji: za pisanje programa kojima su napravljeni sajt, slajdovi, slike i dokumenti, za predloge teksta i za jezičku proveru po pravilima autora. Za sadržaj odgovara autor. Napomena se odnosi na sajt i na materijale izrađene od 2026. godine.</p>
-</footer>
-</div>
-<script>
-(function(){var v=document.getElementById('anim');if(!v)return;var im=["sts", "squat", "jump"],op=["Ustajanje sa stolice: model i sila reakcije podloge", "Čučanj: model i sila reakcije podloge", "Skok sa počučnjem: model i sila reakcije podloge"],i=0,t=null,
-b=[].slice.call(document.querySelectorAll('.anim button')),
-miran=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-function pusti(){var p=v.play();if(p&&p.catch)p.catch(function(){});}
-function idi(k,auto){clearTimeout(t);i=k;v.src='animacije/'+im[k]+'.mp4';v.poster='animacije/'+im[k]+'.jpg';
-v.setAttribute('aria-label',op[k]);
-b.forEach(function(x,j){x.setAttribute('aria-pressed',j===k);});if(!miran||!auto)pusti();}
-v.addEventListener('ended',function(){if(!miran)t=setTimeout(function(){idi((i+1)%im.length,true);},1200);});
-b.forEach(function(x,j){x.addEventListener('click',function(){idi(j,false);});});
-if(!miran)pusti();})();
-</script>
+  <a class="skip" href="#sadrzaj">Skip to content</a>
+  <header class="header wrap">
+    <a class="identity" href="#" aria-label="Dragan Mirkov, home"><span>Dragan Mirkov</span></a>
+    <nav aria-label="Main navigation">
+      <a href="en/teaching/index.html">Teaching</a>
+      <a href="en/research/index.html">Research</a>
+      <a href="en/consulting/index.html">Consulting</a>
+      <a href="en/about/index.html">About</a>
+      <span class="language-picker"><span lang="en" aria-current="true">English</span><a href="sr/index.html" lang="sr-Latn" hreflang="sr-Latn">Srpski</a></span></nav>
+  </header>
+  <main id="sadrzaj">
+    <section class="hero wrap" aria-labelledby="glavni-naslov">
+      <div class="hero-copy">
+        <p class="affiliation">Full Professor, Faculty of Sport and Physical Education, University of Belgrade</p>
+        <h1 id="glavni-naslov">Dragan Mirkov</h1>
+        <p class="main-thought">From measurement to decision in sport and exercise.</p>
+        <p class="intro">Throughout my career as a researcher and university professor, my focus has been on human physical fitness and methods for measuring it objectively and accurately. Collaboration with athletes, sports organizations, and the measurement equipment industry is an integral part of this work.</p>
+      </div>
+      <figure class="portrait">
+        <img src="assets/predavanje_oks.jpg" width="1200" height="900" alt="Dragan Mirkov lecturing at the 3rd Sports Forum of the Olympic Committee of Serbia, Belgrade, 2025.">
+        <figcaption>Photo: Olympic Committee of Serbia</figcaption>
+      </figure>
+    </section>
+
+    <nav class="pathways wrap" aria-label="Areas of work">
+      <a href="en/teaching/index.html"><span class="path-title">Teaching</span><span class="path-note">Lecture materials and recordings, exercises, datasets for independent study, and useful links for the courses I teach.</span></a>
+      <a href="en/research/index.html"><span class="path-title">Research</span><span class="path-note">Research into human physical fitness and how it changes with training, fatigue, and injury, alongside methods for measuring it.</span></a>
+      <a href="en/consulting/index.html"><span class="path-title">Consulting</span><span class="path-note">Collaboration with athletes, sports organizations, and measurement equipment manufacturers on the development and application of measurement systems in sport and rehabilitation.</span></a>
+    </nav>
+
+    <section class="movement wrap" aria-label="Movement animations">
+      <figure class="motion-figure">
+        <figcaption>Ground reaction force over time, relative to body weight, during sit-to-stand, squat and countermovement jump (schematic curves).</figcaption>
+        <div class="video-stage">
+          <div class="model-view">
+          <video id="motion" muted playsinline preload="auto" width="1664" height="606" poster="assets/en/sts.jpg" aria-label="Sit-to-stand: model and ground reaction force" data-assets="assets/en/">
+            <source src="assets/en/sts.mp4" type="video/mp4">
+            Your browser does not support video. <a href="assets/en/sts.mp4">Open the animation</a>.
+          </source></video>
+          </div>
+          <div class="graph-view" aria-hidden="true"><video id="motion-graph" muted playsinline preload="none" poster="assets/en/sts.jpg" tabindex="-1"></video></div>
+        </div>
+        <div class="motion-controls">
+          <div class="motion-choices" role="group" aria-label="Choose a movement">
+            <button type="button" data-motion="sts" aria-pressed="true">Sit-to-stand</button>
+            <button type="button" data-motion="squat" aria-pressed="false">Squat</button>
+            <button type="button" data-motion="jump" aria-pressed="false">Countermovement jump</button>
+          </div>
+          <button class="playback" id="playback" type="button" aria-label="Pause animation"><span class="playback-icon" aria-hidden="true">Ⅱ</span><span id="playback-label">Pause</span></button>
+        </div>
+      </figure>
+    </section>
+
+    <section class="teaching" id="nastava" aria-labelledby="nastava-naslov">
+      <div class="wrap teaching-layout">
+        <div class="teaching-intro">
+          <h2 id="nastava-naslov">Teaching</h2>
+          <p>The teaching section of this site is designed to help students of the Faculty of Sport and Physical Education follow classes and study for the courses they take. The material is organized by lesson: lectures, video lectures, exercises and data for independent work.</p>
+          <a class="text-link" href="en/teaching/index.html">All teaching materials</a>
+        </div>
+        <div class="course-list" aria-label="Courses">
+          <a href="predmeti/oit/index.html"><span class="course-level">Available in Serbian only</span><h3>Basics of Information Technology in Physical Education and Sport</h3></a>
+          <a href="predmeti/stat-ias/index.html"><span class="course-level">Available in Serbian only</span><h3>Introduction to Statistics in Physical Education and Sport</h3></a>
+          <a href="predmeti/isfvsp/index.html"><span class="course-level">Available in Serbian only</span><h3>Information Systems in Physical Education and Sport</h3></a>
+          <a href="en/courses/stat-das/index.html"><span class="course-level">Doctoral studies · 12 lessons · 3 with video</span><h3>Statistics in Physical Education and Sport</h3></a>
+          <a href="en/courses/data-collection/index.html"><span class="course-level">Doctoral studies, elective course · 5 lessons · in preparation</span><h3>Methods for Data Collection and Processing in Biomedical Research</h3></a>
+          <a href="predmeti/ossi/index.html"><span class="course-level">Available in Serbian only</span><h3>Osnove sportske statistike i informatike</h3></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about wrap" id="o-meni" aria-labelledby="o-meni-naslov">
+      <div><h2 id="o-meni-naslov">About</h2></div>
+      <div class="about-copy"><p>I hold a degree in physics, a master’s degree in biophysics, and a PhD with a thesis in biomechanics and motor control. Alongside my work at the University of Belgrade, I have held and continue to hold visiting professorships in biophysics and biomechanics at universities in Croatia and at the University of Giessen.</p><p>I conduct research at the Faculty of Sport and Physical Education, University of Belgrade, and collaborate with laboratories abroad. I also work with companies on the development and application of measurement systems in sport and rehabilitation, including testing protocols, data processing and interpretation of results.</p><a class="text-link" href="en/about/index.html">About</a></div>
+    </section>
+  </main>
+  <footer class="footer wrap">
+    <div class="footer-top"><a class="footer-name" href="mailto:dragan.mirkov@fsfv.bg.ac.rs">dragan.mirkov@fsfv.bg.ac.rs</a></div>
+    <div class="footer-bottom"><span>Materials: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en">CC BY-NC-SA 4.0</a></span><details><summary>About the materials and use of AI</summary><div><p>The materials may be used, shared and adapted with attribution, for non-commercial purposes only and under the same license.</p><p>Use of artificial intelligence: the author led the work on this site and its materials from the initial idea to the finished content, designing them, setting the rules for writing and language use, and checking every part. Claude Code (Anthropic) and Codex (OpenAI), AI-based assistants, were used to write the programs that generate the site, slides, figures and documents, to draft text, and to check the language against the author's rules. The author is responsible for the content. This note applies to the site and to the materials prepared since 2026.</p></div></details></div>
+  </footer>
 </body>
 </html>

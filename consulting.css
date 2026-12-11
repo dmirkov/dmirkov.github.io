@@ -1,0 +1,62 @@
+/* Consulting preview: a quiet editorial layout, with original documentary images. */
+.consulting-editorial{max-width:none}
+.consulting-intro{max-width:780px;padding:12px 0 30px}
+.consulting-intro h1{font-size:clamp(36px,4.5vw,54px);letter-spacing:-.035em;margin-bottom:24px}
+.consulting-intro p{font-size:20px;line-height:1.75;color:#42515d}
+.consulting-editorial .collaboration-heading{font-size:15px;font-weight:500;letter-spacing:.035em;color:var(--muted);border:0;padding:0;margin:0 0 34px}
+.collaboration-row{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center;padding:52px 0;border-top:1px solid var(--line)}
+.all4gym-row{padding-top:42px;align-items:center}
+.collaboration-copy{max-width:530px}
+.collaboration-index{display:block;color:var(--blue);font-size:13px;letter-spacing:.12em;font-variant-numeric:tabular-nums;margin-bottom:16px}
+.consulting-editorial h3{font-size:29px;font-weight:550;letter-spacing:-.025em;margin:0 0 20px}
+.collaboration-copy p{font-size:17px;line-height:1.8;margin:0}
+.collaboration-copy .product-overview-link{font-size:15px;margin-top:22px;font-weight:550}
+.collaboration-figure{margin:0;min-width:0}
+.image-link{display:block;background:#f1f3f4;border:1px solid #e2e6e8;overflow:hidden;text-decoration:none!important;outline-offset:5px}
+.image-link img{display:block;width:100%;height:auto;max-width:100%}
+.image-link:hover{border-color:#829ba9}
+.chair-figure{max-width:440px;justify-self:end}
+.chair-diptych{display:grid;gap:3px;background:white}
+.collaboration-figure figcaption{font-size:13px;line-height:1.65;color:var(--muted);margin-top:13px;max-width:64ch}
+.collaboration-figure figcaption a{color:inherit;text-underline-offset:3px}
+.reverse-row{grid-template-columns:1.15fr 1fr}
+.reverse-row .collaboration-copy{grid-column:2;grid-row:1}
+.reverse-row .collaboration-figure{grid-column:1;grid-row:1}
+.collaboration-feature{padding:52px 0 56px;border-top:1px solid var(--line)}
+.collaboration-feature>.collaboration-copy{max-width:760px}
+.onescrin-gallery{display:grid;grid-template-columns:.85fr 1.4fr;gap:30px;margin-top:32px;align-items:start}
+.figure-label{display:block;color:var(--ink);font-size:14px;font-weight:550;margin-bottom:3px}
+.course-reference{margin-top:28px;padding:22px 0 0 22px;border-top:1px solid var(--line);border-left:2px solid #b7cbd6;max-width:760px}
+.course-reference p{font-size:16px;line-height:1.75;margin:0 0 10px}
+.course-reference>a{font-size:15px;font-weight:550}
+.course-reference>a span{display:inline-block;margin-left:5px}
+.microsoft-note{padding:42px 0 46px;border-block:1px solid var(--line)}
+.microsoft-note p{max-width:780px;font-size:17px;margin:0}
+.consulting-editorial .microsoft-note h3{font-size:23px}
+.consulting-contact{display:grid;grid-template-columns:1fr 1fr;gap:64px;padding:38px 0 0;align-items:start}
+.consulting-contact h2{border:0;padding:0;margin:0 0 16px;font-size:22px}
+.consulting-contact p{font-size:17px;margin:0}
+.consulting-contact .kinetics-note{max-width:350px;font-size:15px;line-height:1.8;color:var(--muted);padding-top:4px;justify-self:end}
+@media(max-width:850px){
+ .collaboration-row,.reverse-row{gap:32px;grid-template-columns:1fr 1fr}
+ .onescrin-gallery{gap:20px;grid-template-columns:1fr 1.2fr}
+ .consulting-editorial h3{font-size:25px}
+}
+@media(max-width:620px){
+ .consulting-intro{padding-top:8px;padding-bottom:20px}
+ .consulting-intro p{font-size:18px;line-height:1.75}
+ .consulting-editorial .collaboration-heading{font-size:14px;line-height:1.6;margin-bottom:24px}
+ .collaboration-row,.reverse-row{grid-template-columns:1fr;gap:26px;padding:32px 0}
+ .reverse-row .collaboration-copy,.reverse-row .collaboration-figure{grid-column:auto;grid-row:auto}
+ .collaboration-index{margin-bottom:12px}
+ .collaboration-copy p,.microsoft-note p{font-size:16px;line-height:1.8}
+ .consulting-editorial h3{font-size:25px;margin-bottom:16px}
+ .chair-figure{max-width:440px;justify-self:start}
+ .collaboration-feature{padding:32px 0}
+ .onescrin-gallery{grid-template-columns:1fr;gap:28px;margin-top:26px}
+ .movement-figure{max-width:100%}
+ .microsoft-note{padding:30px 0}
+ .consulting-editorial .microsoft-note h3{font-size:22px}
+ .consulting-contact{grid-template-columns:1fr;gap:28px;padding-top:30px}
+ .consulting-contact .kinetics-note{justify-self:start;max-width:100%}
+}

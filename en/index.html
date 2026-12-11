@@ -1,39 +1,5 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dragan Mirkov</title>
-<meta name="description" content="Dragan Mirkov: measurement in sport — teaching, research and consulting on measurement equipment.">
-<link rel="stylesheet" href="../stil.css?v=ba8b170f">
-<link rel="alternate" hreflang="en" href="./">
-<link rel="alternate" hreflang="sr-Latn" href="../">
-</head>
-<body>
-<div class="wrap">
-<nav class="glavni"><a class="ime" href="./">Dragan Mirkov</a><div class="desno"><a href="./teaching/">Teaching</a><a href="./research/">Research</a><a href="./consulting/">Consulting</a><a href="./about/">About</a><a class="jezik" href="../" hreflang="sr-Latn" lang="sr-Latn">Srpski</a></div></nav>
-<main>
-<div class="licni"><p class="siv">Full Professor, Faculty of Sport and Physical Education, University of Belgrade</p><h1>Dragan Mirkov</h1><div class="licni-telo sa-slikom"><div class="licni-tekst"><p class="misao">From measurement to decision in sport and exercise.</p><p class="pojasnjenje">I work on every step between a measuring device and the person who acts on its results: what the device records, how the data are processed, and what the result means.</p><p class="bio">I graduated in physics, then earned a master&#x27;s in biophysics and a doctorate in sport sciences (biomechanics and motor control). Besides Belgrade, I have taught at universities in Croatia, and as a visiting professor of biomechanics at the University of Giessen. I collaborate on research with laboratories abroad and work with companies that develop or use measurement equipment.</p></div><figure class="portret"><img src="slike/predavanje_oks.jpg" width="1200" height="900" alt="Dragan Mirkov lecturing at the 3rd Sports Forum of the Olympic Committee of Serbia, Belgrade, 2025."><figcaption>Photo: Olympic Committee of Serbia</figcaption></figure></div></div>
-<figure class="anim"><p class="anim-natpis">Ground reaction force over time, relative to body weight, during sit-to-stand, squat and countermovement jump (schematic curves).</p><video id="anim" muted playsinline preload="auto" poster="animacije/sts.jpg" src="animacije/sts.mp4" aria-label="Sit-to-stand: model and ground reaction force"></video><figcaption class="izbor"><button type="button" data-k="0" aria-pressed="true">Sit-to-stand</button><button type="button" data-k="1" aria-pressed="false">Squat</button><button type="button" data-k="2" aria-pressed="false">Countermovement jump</button></figcaption></figure>
-<div class="kartice"><a class="kartica" href="teaching/"><div class="nz">Teaching</div><p>Lecture materials and recordings, exercises and datasets for my courses at the Faculty of Sport and Physical Education.</p></a><a class="kartica" href="research/"><div class="nz">Research</div><p>Whether a measurement can be trusted, what it reveals about muscle function after training, fatigue or injury, and how it is used to monitor performance and recovery.</p></a><a class="kartica" href="consulting/"><div class="nz">Consulting</div><p>Measurement equipment in daily practice: for companies that develop it and practitioners who use it in sport and rehabilitation.</p></a></div>
-</main>
-<footer>
-<p>Contact: <a href="mailto:dragan.mirkov@fsfv.bg.ac.rs">dragan.mirkov@fsfv.bg.ac.rs</a></p>
-<p>Materials: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en" rel="license">CC BY-NC-SA 4.0</a>. The materials may be used, shared and adapted with attribution, for non-commercial purposes only and under the same license.</p>
-<p>Use of artificial intelligence: the author led the work on this site and its materials from the initial idea to the finished content, designing them, setting the rules for writing and language use, and checking every part. Claude Code (Anthropic) and Codex (OpenAI), AI-based assistants, were used to write the programs that generate the site, slides, figures and documents, to draft text, and to check the language against the author&#x27;s rules. The author is responsible for the content. This note applies to the site and to the materials prepared since 2026.</p>
-</footer>
-</div>
-<script>
-(function(){var v=document.getElementById('anim');if(!v)return;var im=["sts", "squat", "jump"],op=["Sit-to-stand: model and ground reaction force", "Squat: model and ground reaction force", "Countermovement jump: model and ground reaction force"],i=0,t=null,
-b=[].slice.call(document.querySelectorAll('.anim button')),
-miran=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-function pusti(){var p=v.play();if(p&&p.catch)p.catch(function(){});}
-function idi(k,auto){clearTimeout(t);i=k;v.src='animacije/'+im[k]+'.mp4';v.poster='animacije/'+im[k]+'.jpg';
-v.setAttribute('aria-label',op[k]);
-b.forEach(function(x,j){x.setAttribute('aria-pressed',j===k);});if(!miran||!auto)pusti();}
-v.addEventListener('ended',function(){if(!miran)t=setTimeout(function(){idi((i+1)%im.length,true);},1200);});
-b.forEach(function(x,j){x.addEventListener('click',function(){idi(j,false);});});
-if(!miran)pusti();})();
-</script>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><title>Dragan Mirkov</title>
+<link rel="canonical" href="https://draganmirkov.com/">
+<meta http-equiv="refresh" content="0; url=../index.html"></head>
+<body><p><a href="../index.html">Dragan Mirkov</a></p></body></html>

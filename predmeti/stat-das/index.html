@@ -3,27 +3,99 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Statistika u fizičkom vaspitanju i sportu</title>
+<meta name="robots" content="noindex,nofollow">
+<title>Statistika u fizičkom vaspitanju i sportu · lokalni predlog</title>
 <meta name="description" content="Statističke metode u istraživanjima u fizičkom vaspitanju i sportu: od opisa podataka i osnova statističkog zaključivanja do korelacije i regresije, t-testa, analize varijanse, pouzdanosti merenja i neparametrijskih testova. Nastava prati udžbenik Weir i Vincent (2021).">
-<link rel="stylesheet" href="../../stil.css?v=ba8b170f">
-<link rel="alternate" hreflang="sr-Latn" href="./">
-<link rel="alternate" hreflang="en" href="../../en/courses/stat-das/">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../teaching.css">
 </head>
 <body>
-<div class="wrap">
-<nav class="glavni"><a class="ime" href="../../">Dragan Mirkov</a><div class="desno"><a href="../../nastava/">Nastava</a><a href="../../nauka/">Nauka</a><a href="../../savetovanje/">Savetovanje</a><a href="../../o-meni/">O meni</a><a class="jezik" href="../../en/courses/stat-das/" hreflang="en" lang="en">English</a></div><div class="meni"><a href="../../predmeti/oit/"><span class="nz">Informacione tehnologije</span><span class="nv">osnovne i integrisane</span></a><a href="../../predmeti/stat-ias/"><span class="nz">Uvod u statistiku</span><span class="nv">integrisane</span></a><a href="../../predmeti/isfvsp/"><span class="nz">Informacioni sistemi</span><span class="nv">master</span></a><a href="../../predmeti/stat-das/" aria-current="page"><span class="nz">Statistika</span><span class="nv">doktorske</span></a><a href="../../predmeti/prikupljanje-podataka/"><span class="nz">Prikupljanje podataka</span><span class="nv">doktorske</span></a><a href="../../predmeti/ossi/"><span class="nz">IT i statistika za trenere</span><span class="nv">stručno osposobljavanje</span></a></div></nav><nav class="mrvice"><a href="../../">Početna</a><span class="sep">›</span><a href="../../nastava/">Nastava</a><span class="sep">›</span><span>Statistika u fizičkom vaspitanju i sportu</span></nav>
-<main>
-<div class="hero"><div><p class="siv">Doktorske akademske studije</p><h1>Statistika u fizičkom vaspitanju i sportu</h1><p class="uvod">Statističke metode u istraživanjima u fizičkom vaspitanju i sportu: od opisa podataka i osnova statističkog zaključivanja do korelacije i regresije, t-testa, analize varijanse, pouzdanosti merenja i neparametrijskih testova. Nastava prati udžbenik Weir i Vincent (2021).</p></div><div class="slika"><svg viewBox="0 0 480 270" role="img" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><polyline points="24.0,228.6 28.8,228.3 33.6,228.1 38.4,227.7 43.2,227.3 48.0,226.8 52.8,226.2 57.6,225.4 62.4,224.6 67.2,223.6 72.0,222.4 76.8,221.0 81.6,219.4 86.4,217.6 91.2,215.5 96.0,213.2 100.8,210.5 105.6,207.6 110.4,204.3 115.2,200.6 120.0,196.6 124.8,192.2 129.6,187.5 134.4,182.4 139.2,176.9 144.0,171.1 148.8,165.0 153.6,158.6 158.4,152.0 163.2,145.2 168.0,138.2 172.8,131.2 177.6,124.2 182.4,117.3 187.2,110.5 192.0,104.0 196.8,97.7 201.6,91.9 206.4,86.5 211.2,81.7 216.0,77.5 220.8,74.0 225.6,71.2 230.4,69.1 235.2,67.9 240.0,67.5 244.8,67.9 249.6,69.1 254.4,71.2 259.2,74.0 264.0,77.5 268.8,81.7 273.6,86.5 278.4,91.9 283.2,97.7 288.0,104.0 292.8,110.5 297.6,117.3 302.4,124.2 307.2,131.2 312.0,138.2 316.8,145.2 321.6,152.0 326.4,158.6 331.2,165.0 336.0,171.1 340.8,176.9 345.6,182.4 350.4,187.5 355.2,192.2 360.0,196.6 364.8,200.6 369.6,204.3 374.4,207.6 379.2,210.5 384.0,213.2 388.8,215.5 393.6,217.6 398.4,219.4 403.2,221.0 408.0,222.4 412.8,223.6 417.6,224.6 422.4,225.4 427.2,226.2 432.0,226.8 436.8,227.3 441.6,227.7 446.4,228.1 451.2,228.3 456.0,228.6" fill="none" stroke="#15222C" stroke-width="3"/><polygon points="350.4,229.5 350.4,187.5 355.2,192.2 360.0,196.6 364.8,200.6 369.6,204.3 374.4,207.6 379.2,210.5 384.0,213.2 388.8,215.5 393.6,217.6 398.4,219.4 403.2,221.0 408.0,222.4 412.8,223.6 417.6,224.6 422.4,225.4 427.2,226.2 432.0,226.8 436.8,227.3 441.6,227.7 446.4,228.1 451.2,228.3 456.0,228.6 456.0,229.5" fill="#B4501E" opacity=".85"/><line x1="24.0" x2="456.0" y1="229.5" y2="229.5" stroke="#A3ABB2" stroke-width="1.5"/><line x1="240.0" x2="240.0" y1="59.4" y2="229.5" stroke="#2F6F9F" stroke-width="1.5" stroke-dasharray="4 4"/></svg></div></div>
+<a class="skip" href="#sadrzaj">Pređi na sadržaj</a><header class="header wrap"><a class="identity" href="../../sr/index.html">Dragan Mirkov</a><nav aria-label="Glavna navigacija"><a href="../../nastava/index.html">Nastava</a><a href="../../nauka/index.html">Nauka</a><a href="../../savetovanje/index.html">Savetovanje</a><a href="../../o-meni/index.html">O meni</a><a class="language" href="../../en/courses/stat-das/index.html" hreflang="en" lang="en">English</a></nav></header><nav class="subject-switch wrap" aria-label="Predmeti"><a href="../oit/index.html"><span class="nz">Informacione tehnologije</span><span class="nv">osnovne i integrisane</span></a><a href="../stat-ias/index.html"><span class="nz">Uvod u statistiku</span><span class="nv">integrisane</span></a><a href="../isfvsp/index.html"><span class="nz">Informacioni sistemi</span><span class="nv">master</span></a><a href="index.html" aria-current="page"><span class="nz">Statistika</span><span class="nv">doktorske</span></a><a href="../prikupljanje-podataka/index.html"><span class="nz">Prikupljanje podataka</span><span class="nv">doktorske</span></a><a href="../ossi/index.html"><span class="nz">IT i statistika za trenere</span><span class="nv">stručno osposobljavanje</span></a></nav><nav class="breadcrumbs wrap" aria-label="Putanja stranice"><a href="../../sr/index.html">Početna</a><span class="sep">›</span><a href="../../nastava/index.html">Nastava</a><span class="sep">›</span><span>Statistika u fizičkom vaspitanju i sportu</span></nav>
+<main id="sadrzaj" class="wrap course-page">
+<div class="course-hero">
+<div>
+<p class="siv">Doktorske akademske studije</p>
+<h1>Statistika u fizičkom vaspitanju i sportu</h1>
+<p class="uvod">Statističke metode u istraživanjima u fizičkom vaspitanju i sportu: od opisa podataka i osnova statističkog zaključivanja do korelacije i regresije, t-testa, analize varijanse, pouzdanosti merenja i neparametrijskih testova. Nastava prati udžbenik Weir i Vincent (2021).</p>
+</div>
+<div class="slika"><img src="../../assets/course-thumbs/stat-das.svg" alt="" width="240" height="160" loading="lazy"></div>
+</div>
 <h2>Lekcije</h2>
-<div class="leg"><span class="l1">video predavanje</span><span class="">uskoro</span></div>
-<ol class="put"><li class="mat"><span class="d"></span><div class="br">Lekcija 0</div><a href="n00/"><div class="nz">Uvodni čas — način rada</div><div class="pod">Raspored, nastavnici, udžbenik, tok nedelje, šta uraditi pre prvog časa</div></a></li><li class="novi"><span class="d"></span><div class="br">Lekcija 1</div><a href="n01/"><div class="nz">Merenje, prikaz podataka, percentili, centralna tendencija i varijabilnost</div><div class="pod">Weir i Vincent (2021), poglavlja 1–5</div><div class="st">Video 34:40</div><div class="prev"><img src="n01/naslov.jpg" alt="" loading="lazy"></div></a></li><li class="novi"><span class="d"></span><div class="br">Lekcija 2</div><a href="n02/"><div class="nz">Normalna raspodela i osnove statističkog zaključivanja</div><div class="pod">Weir i Vincent (2021), poglavlja 6–7</div><div class="st">Video 38:17</div><div class="prev"><img src="n02/naslov.jpg" alt="" loading="lazy"></div></a></li><li class="novi"><span class="d"></span><div class="br">Lekcija 3</div><a href="n03/"><div class="nz">Korelacija i regresija: jednostruka i višestruka</div><div class="pod">Weir i Vincent (2021), poglavlja 8–9</div><div class="st">Video 62:26</div><div class="prev"><img src="n03/naslov.jpg" alt="" loading="lazy"></div></a></li><li class="bez"><span class="d"></span><div class="br">Lekcija 4</div><div class="nz">t-test</div><div class="pod">Weir i Vincent (2021), poglavlje 10</div></li><li class="bez"><span class="d"></span><div class="br">Lekcija 5</div><div class="nz">Jednofaktorska analiza varijanse i analiza varijanse sa ponovljenim merenjima</div><div class="pod">Weir i Vincent (2021), poglavlja 11–12</div></li><li class="bez"><span class="d"></span><div class="br">Lekcija 6</div><div class="nz">Pouzdanost merenja</div><div class="pod">Weir i Vincent (2021), poglavlje 13</div></li><li class="bez"><span class="d"></span><div class="br">Lekcija 7</div><div class="nz">Faktorijalna analiza varijanse</div><div class="pod">Weir i Vincent (2021), poglavlje 14</div></li><li class="bez"><span class="d"></span><div class="br">Lekcija 8</div><div class="nz">Analiza kovarijanse</div><div class="pod">Weir i Vincent (2021), poglavlje 15</div></li><li class="bez"><span class="d"></span><div class="br">Lekcija 9</div><div class="nz">Neparametrijski testovi i kliničke mere povezanosti</div><div class="pod">Weir i Vincent (2021), poglavlja 16–17</div></li><li class="bez"><span class="d"></span><div class="br">Lekcija 10</div><div class="nz">Napredne statističke procedure</div><div class="pod">Weir i Vincent (2021), poglavlje 18</div></li><li class="bez"><span class="d"></span><div class="br">Lekcija 11</div><div class="nz">Predispit (završni test)</div></li></ol>
+<div class="leg">
+<span class="l1">video predavanje</span><span class="">uskoro</span>
+</div>
+<ol class="put">
+<li class="mat">
+<span class="d"></span><div class="br">Lekcija 0</div>
+<a href="n00/index.html"><div class="nz">Uvodni čas — način rada</div>
+<div class="pod">Raspored, nastavnici, udžbenik, tok nedelje, šta uraditi pre prvog časa</div></a>
+</li>
+<li class="novi">
+<span class="d"></span><div class="br">Lekcija 1</div>
+<a href="n01/index.html"><div class="nz">Merenje, prikaz podataka, percentili, centralna tendencija i varijabilnost</div>
+<div class="pod">Weir i Vincent (2021), poglavlja 1–5</div>
+<div class="st">Video 34:40</div>
+<div class="prev"><img src="n01/naslov.jpg" alt="" loading="lazy"></div></a>
+</li>
+<li class="novi">
+<span class="d"></span><div class="br">Lekcija 2</div>
+<a href="n02/index.html"><div class="nz">Normalna raspodela i osnove statističkog zaključivanja</div>
+<div class="pod">Weir i Vincent (2021), poglavlja 6–7</div>
+<div class="st">Video 38:17</div>
+<div class="prev"><img src="n02/naslov.jpg" alt="" loading="lazy"></div></a>
+</li>
+<li class="novi">
+<span class="d"></span><div class="br">Lekcija 3</div>
+<a href="n03/index.html"><div class="nz">Korelacija i regresija: jednostruka i višestruka</div>
+<div class="pod">Weir i Vincent (2021), poglavlja 8–9</div>
+<div class="st">Video 62:26</div>
+<div class="prev"><img src="n03/naslov.jpg" alt="" loading="lazy"></div></a>
+</li>
+<li class="bez">
+<span class="d"></span><div class="br">Lekcija 4</div>
+<div class="nz">t-test</div>
+<div class="pod">Weir i Vincent (2021), poglavlje 10</div>
+</li>
+<li class="bez">
+<span class="d"></span><div class="br">Lekcija 5</div>
+<div class="nz">Jednofaktorska analiza varijanse i analiza varijanse sa ponovljenim merenjima</div>
+<div class="pod">Weir i Vincent (2021), poglavlja 11–12</div>
+</li>
+<li class="bez">
+<span class="d"></span><div class="br">Lekcija 6</div>
+<div class="nz">Pouzdanost merenja</div>
+<div class="pod">Weir i Vincent (2021), poglavlje 13</div>
+</li>
+<li class="bez">
+<span class="d"></span><div class="br">Lekcija 7</div>
+<div class="nz">Faktorijalna analiza varijanse</div>
+<div class="pod">Weir i Vincent (2021), poglavlje 14</div>
+</li>
+<li class="bez">
+<span class="d"></span><div class="br">Lekcija 8</div>
+<div class="nz">Analiza kovarijanse</div>
+<div class="pod">Weir i Vincent (2021), poglavlje 15</div>
+</li>
+<li class="bez">
+<span class="d"></span><div class="br">Lekcija 9</div>
+<div class="nz">Neparametrijski testovi i kliničke mere povezanosti</div>
+<div class="pod">Weir i Vincent (2021), poglavlja 16–17</div>
+</li>
+<li class="bez">
+<span class="d"></span><div class="br">Lekcija 10</div>
+<div class="nz">Napredne statističke procedure</div>
+<div class="pod">Weir i Vincent (2021), poglavlje 18</div>
+</li>
+<li class="bez">
+<span class="d"></span><div class="br">Lekcija 11</div>
+<div class="nz">Predispit (završni test)</div>
+</li>
+</ol>
 </main>
-<footer>
+<footer class="footer wrap source-footer">
 <p>Kontakt: <a href="mailto:dragan.mirkov@fsfv.bg.ac.rs">dragan.mirkov@fsfv.bg.ac.rs</a></p>
 <p>Materijali: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.sr-Latn" rel="license">CC BY-NC-SA 4.0</a>. Materijali smeju da se koriste, dele i prerađuju uz navođenje autora, samo u nekomercijalne svrhe i pod istom licencom.</p>
 <p>Upotreba veštačke inteligencije: autor je vodio izradu sajta i materijala od ideje do gotovog sadržaja — osmislio ih je, postavio pravila pisanja i upotrebe jezika i proverio svaki deo. Kao pomoć su korišćeni Claude Code (Anthropic) i Codex (OpenAI), asistenti zasnovani na veštačkoj inteligenciji: za pisanje programa kojima su napravljeni sajt, slajdovi, slike i dokumenti, za predloge teksta i za jezičku proveru po pravilima autora. Za sadržaj odgovara autor. Napomena se odnosi na sajt i na materijale izrađene od 2026. godine.</p>
 </footer>
-</div>
-
 </body>
 </html>
