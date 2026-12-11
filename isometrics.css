@@ -133,11 +133,13 @@
 .isometrics-feature .study-use{font-size:13px;line-height:1.7;margin-bottom:0}
 @media(max-width:700px){.iso-hero{gap:24px}.iso-measures-compact{grid-template-columns:1fr;gap:8px}.iso-core-parts>div{padding:18px 20px}.iso-software{grid-template-columns:1fr;gap:18px}.iso-chair-position img{height:300px}.isometrics-feature .study-list{grid-template-columns:1fr}.iso-setups h4{margin-top:14px}.iso-handgrip{gap:24px}.iso-section{padding-top:28px}}
 @media(max-width:500px){.iso-chair-position img{height:auto;max-height:380px}.iso-chair-positions{gap:26px}.iso-handgrip{grid-template-columns:1fr}.iso-handgrip figure{max-width:220px}.iso-hero-figure{max-width:360px}.iso-hero-figure img{max-height:200px}.iso-application-nav a{padding:6px 0}}
-.iso-report-sample{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:40px;align-items:center;padding:28px;background:var(--wash);margin-top:28px}
-.iso-report-preview{margin:0;border:1px solid #dce5eb;box-shadow:0 5px 18px #17313b0a;background:white}
-.iso-report-preview img{display:block;width:100%;height:auto}
-.iso-report-sample>div{max-width:58ch}
-.iso-report-sample p{font-size:15px;color:var(--muted)}
-.iso-report-links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:20px;font-size:14px}
-@media(max-width:700px){.iso-report-sample{grid-template-columns:170px minmax(0,1fr);gap:24px;padding:22px}.isometrics-feature .iso-report-sample h2{font-size:24px}}
-@media(max-width:500px){.iso-report-sample{grid-template-columns:1fr}.iso-report-preview{max-width:240px}.iso-report-links{display:grid}}
+.iso-report-examples{margin-top:30px;border-top:1px solid var(--line)}
+.iso-athlete-panel{margin:0 0 24px;max-width:850px;border:1px solid var(--line);padding:12px;background:#fafbfc}
+.iso-athlete-panel img{display:block;width:100%;height:auto}
+.iso-report-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.iso-report-detail{margin:0;min-width:0;border:1px solid var(--line);padding:12px;background:#fafbfc}
+.iso-report-detail img{display:block;width:100%;height:auto}
+.iso-report-explanation{max-width:85ch;font-size:15px!important;line-height:1.8!important;color:var(--muted);margin-top:22px!important}
+@media(max-width:620px){.iso-report-pair{grid-template-columns:1fr;gap:20px}.iso-athlete-panel,.iso-report-detail{padding:6px}.iso-report-explanation{font-size:15px!important}}
+.iso-athlete-panel{box-sizing:border-box;width:calc((100% - 24px)/2);max-width:none}
+@media(max-width:620px){.iso-athlete-panel{width:100%}}
