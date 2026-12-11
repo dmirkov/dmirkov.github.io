@@ -65,3 +65,8 @@
 .product-gallery img{display:block;width:100%;height:auto}
 .product-gallery figcaption{font-size:13px;line-height:1.6;color:var(--muted);margin-top:10px}
 @media(max-width:620px){.product-gallery{grid-template-columns:1fr;gap:24px}}
+.product-card-primary{grid-column:1/-1;background:var(--wash);border-top:2px solid #9db7c7;padding:34px;margin-bottom:28px}
+.product-card-primary h2{font-size:32px}
+.product-card-primary p{max-width:70ch}
+@media(max-width:620px){.product-card-primary{padding:25px}.product-card-primary h2{font-size:28px}}
+.study-application{font-size:12px!important;line-height:1.5!important;color:var(--blue);font-weight:550;margin:0 0 8px!important}
