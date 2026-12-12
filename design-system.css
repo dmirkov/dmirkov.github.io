@@ -1,0 +1,257 @@
+/* Shared design rules, v1. Loaded last on all content pages.
+   Roles are assigned by apply_design_system.py; content and assets stay intact. */
+:root {
+  --ds-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --ds-ink: #22313b;
+  --ds-muted: #55616a;
+  --ds-accent: #245f82;
+  --ds-line: #d3dce1;
+  --ds-surface: #f3f6f8;
+  --ds-photo-surface: #f6f3ee;
+  --ds-white: #fff;
+  --ds-title: 2.5rem;
+  --ds-brand-title: 3rem;
+  --ds-section: 1.75rem;
+  --ds-subheading: 1.375rem;
+  --ds-lead: 1.25rem;
+  --ds-body: 1.125rem;
+  --ds-secondary: 1rem;
+  --ds-reference: .9375rem;
+  --ds-small: .875rem;
+  --ds-reading: 1.7;
+  --ds-detail: 1.65;
+  --ds-heading: 1.25;
+  --ds-regular: 400;
+  --ds-semibold: 600;
+  --ds-1: .25rem;
+  --ds-2: .5rem;
+  --ds-3: .75rem;
+  --ds-4: 1rem;
+  --ds-6: 1.5rem;
+  --ds-8: 2rem;
+  --ds-12: 3rem;
+  --ds-16: 4rem;
+  --ds-20: 5rem;
+  --ds-page: 70rem;
+  --ds-prose: 45rem;
+  --ds-gutter: 2.5rem;
+  --ds-columns: var(--ds-12);
+}
+body.design-system {
+  --ink: var(--ds-ink); --blue: var(--ds-accent); --muted: var(--ds-muted);
+  --line: var(--ds-line); --wash: var(--ds-surface); --sans: var(--ds-font);
+  font-family: var(--ds-font); font-size: var(--ds-body);
+  line-height: var(--ds-reading); font-weight: var(--ds-regular);
+  color: var(--ds-ink); background: var(--ds-white);
+}
+body.design-system .wrap {width: min(var(--ds-page), calc(100% - 2 * var(--ds-gutter)));}
+body.design-system .ds-title {
+  font-size: var(--ds-title); line-height: 1.2; font-weight: var(--ds-semibold);
+  letter-spacing: -.025em; margin: 0 0 var(--ds-6); max-width: 34ch;
+}
+body.design-system .hero .ds-title {font-size: var(--ds-brand-title);}
+body.design-system .ds-section-title {
+  font-size: var(--ds-section); line-height: var(--ds-heading);
+  font-weight: var(--ds-semibold); letter-spacing: -.02em;
+  margin-bottom: var(--ds-6);
+}
+body.design-system .ds-subheading {
+  font-size: var(--ds-subheading); line-height: 1.35;
+  font-weight: var(--ds-semibold); letter-spacing: -.01em;
+  margin-bottom: var(--ds-4);
+}
+body.design-system .ds-card-title {
+  font-size: 1.125rem; line-height: 1.35; font-weight: var(--ds-semibold);
+  letter-spacing: -.01em; margin-bottom: var(--ds-3);
+}
+body.design-system .ds-item-title {
+  font-size: var(--ds-secondary); line-height: 1.45; font-weight: var(--ds-semibold);
+}
+body.design-system .ds-body {
+  font-size: var(--ds-body); line-height: var(--ds-reading);
+  font-weight: var(--ds-regular); margin-bottom: var(--ds-6);
+}
+body.design-system .ds-lead {
+  font-size: var(--ds-lead); line-height: var(--ds-detail);
+  font-weight: var(--ds-regular); color: var(--ds-muted);
+  margin-bottom: var(--ds-6); max-width: var(--ds-prose);
+}
+body.design-system .ds-secondary {
+  font-size: var(--ds-secondary); line-height: var(--ds-detail);
+  font-weight: var(--ds-regular);
+}
+body.design-system .ds-caption {
+  font-size: var(--ds-small); line-height: var(--ds-detail); color: var(--ds-muted);
+  margin-top: var(--ds-3);
+}
+body.design-system .ds-reference {
+  font-size: var(--ds-reference); line-height: var(--ds-detail);
+}
+body.design-system .ds-meta {
+  font-size: var(--ds-small); line-height: var(--ds-detail); color: var(--ds-muted);
+}
+body.design-system .ds-label {
+  font-size: var(--ds-small); line-height: 1.5; font-weight: var(--ds-semibold);
+  color: var(--ds-accent); letter-spacing: .04em;
+}
+body.design-system .ds-note-title {
+  font-size: var(--ds-subheading); line-height: 1.35; font-weight: var(--ds-semibold);
+}
+body.design-system .header {gap: var(--ds-8); padding-block: var(--ds-6);}
+body.design-system .identity {font-size: var(--ds-lead); font-weight: var(--ds-semibold);}
+body.design-system .header nav {font-size: var(--ds-secondary); gap: var(--ds-6);}
+body.design-system .language, body.design-system .language-picker {font-size: var(--ds-small);}
+body.design-system .header nav a[aria-current=page] {color: var(--ds-accent); text-decoration: underline; text-underline-offset: .35em;}
+body.design-system strong, body.design-system b {font-weight: var(--ds-semibold);}
+body.design-system .research-papers summary,
+body.design-system .product-studies summary,
+body.design-system .product-navigation .catalog-back,
+body.design-system .figure-label,
+body.design-system .two-point-method .method-value,
+body.design-system .fajlovi li>a:first-child {font-weight: var(--ds-semibold);}
+body.design-system .text-link,
+body.design-system .research-library,
+body.design-system .research-collaboration>a,
+body.design-system .research-profiles>a,
+body.design-system .product-more,
+body.design-system .manual-link,
+body.design-system .product-history>a,
+body.design-system .course-reference>a,
+body.design-system .product-overview-link a {font-size: var(--ds-secondary); font-weight: var(--ds-semibold);}
+body.design-system .motion-choices button,
+body.design-system .playback {font-size: var(--ds-small);}
+body.design-system .breadcrumbs {font-size: var(--ds-small); padding-block: var(--ds-6);}
+body.design-system .personal-page, body.design-system .products-page {padding-block: var(--ds-6) var(--ds-16);}
+body.design-system .research-intro, body.design-system .consulting-intro {max-width: var(--ds-prose); padding: 0 0 var(--ds-8);}
+body.design-system .research-topic, body.design-system .research-group,
+body.design-system .collaboration-row {gap: var(--ds-columns); padding-block: var(--ds-12);}
+body.design-system .research-topic, body.design-system .research-group {align-items: start;}
+body.design-system .research-topic-nav {margin-bottom: 0; padding-bottom: var(--ds-6); font-size: var(--ds-small);}
+body.design-system .research-index, body.design-system .collaboration-index {font-size: var(--ds-small); margin-bottom: var(--ds-4);}
+body.design-system .research-papers {margin-top: var(--ds-6); padding-top: var(--ds-4);}
+body.design-system .research-papers summary {font-size: var(--ds-secondary);}
+body.design-system .research-papers ol {font-size: var(--ds-reference); line-height: var(--ds-detail);}
+body.design-system .research-papers li>p {font-size: var(--ds-reference); line-height: var(--ds-detail);}
+body.design-system .research-collaboration {max-width: var(--ds-prose); padding-block: var(--ds-12);}
+body.design-system .research-profiles {padding-top: var(--ds-8);}
+body.design-system .collaboration-feature {padding-block: var(--ds-12);}
+body.design-system .collaboration-heading {padding-block: var(--ds-4); margin: 0;}
+body.design-system .omeni {gap: var(--ds-8) var(--ds-columns);}
+body.design-system .omeni .istr ul {column-gap: var(--ds-columns);}
+body.design-system .omeni .blok {padding-top: var(--ds-6);}
+body.design-system .omeni ul {font-size: var(--ds-body); line-height: var(--ds-reading);}
+body.design-system .hero {gap: var(--ds-columns); padding-block: var(--ds-12);}
+body.design-system .main-thought {font-size: var(--ds-subheading); line-height: 1.4; font-weight: var(--ds-semibold);}
+body.design-system .pathways a {padding-block: var(--ds-6);}
+body.design-system .path-title {font-size: var(--ds-subheading); font-weight: var(--ds-semibold);}
+body.design-system .path-note {font-size: var(--ds-secondary); line-height: var(--ds-detail);}
+body.design-system .teaching {padding-block: var(--ds-12);}
+body.design-system .teaching-layout, body.design-system .about {gap: var(--ds-columns);}
+body.design-system .about {padding-block: var(--ds-12);}
+body.design-system .course-list h3 {font-size: var(--ds-secondary); font-weight: var(--ds-semibold);}
+body.design-system .lesson-page {padding-top: var(--ds-6); padding-bottom: var(--ds-16);}
+body.design-system .lesson-layout {grid-template-columns: 14rem minmax(0,1fr); gap: var(--ds-columns);}
+body.design-system .lesson-content .ds-section-title {margin-top: var(--ds-8);}
+body.design-system .lesson-content>.lesson-section:first-child>.ds-section-title {margin-top: 0;}
+body.design-system .lesson-side {font-size: var(--ds-secondary);}
+body.design-system .lesson-section {margin-bottom: var(--ds-12);}
+body.design-system .fajlovi li {font-size: var(--ds-secondary); line-height: var(--ds-detail);}
+body.design-system .section-nav {font-size: var(--ds-small); gap: var(--ds-3);}
+body.design-system .subject-switch a {font-size: var(--ds-small);}
+body.design-system .subject-switch .nv {font-size: var(--ds-small);}
+body.design-system .product-grid {gap: 0 var(--ds-columns);}
+body.design-system .product-card {padding-block: var(--ds-8);}
+body.design-system .product-card-primary {padding: var(--ds-8);}
+body.design-system .product-contact {padding: var(--ds-6) var(--ds-8);}
+body.design-system .product-contact address {font-size: var(--ds-secondary); line-height: var(--ds-reading);}
+body.design-system .course-page,
+body.design-system .teaching-page {padding-top: var(--ds-6); padding-bottom: var(--ds-16);}
+body.design-system .course-hero {padding-top: 0; padding-bottom: var(--ds-8); gap: var(--ds-columns);}
+body.design-system .teaching-page>.uvodni {max-width: var(--ds-prose);}
+body.design-system .traka {gap: var(--ds-8); padding-block: var(--ds-6);}
+body.design-system .put>li {padding-block: var(--ds-6);}
+body.design-system .put .br {font-size: var(--ds-small);}
+body.design-system .put .bez>.nz {font-size: 1.125rem; font-weight: var(--ds-regular);}
+body.design-system .linkovi li {font-size: var(--ds-secondary); line-height: var(--ds-detail);}
+body.design-system .lesson-content ul:not([class]) {font-size: var(--ds-body); line-height: var(--ds-reading);}
+body.design-system .bibliography-list {padding-left: var(--ds-6); font-size: var(--ds-reference); line-height: var(--ds-detail);}
+body.design-system .personal-body:has(.bibliography-list) {max-width: var(--ds-prose);}
+body.design-system .personal-body:has(.bibliography-list) h2 {margin-top: var(--ds-12); padding-top: var(--ds-6);}
+body.design-system .bibliography-list>li {padding-left: var(--ds-1);}
+body.design-system .product-navigation {font-size: var(--ds-small); margin-bottom: var(--ds-8);}
+body.design-system .product-navigation .catalog-back {font-size: var(--ds-small);}
+body.design-system .iso-hero {gap: var(--ds-columns); margin-bottom: var(--ds-8);}
+body.design-system .iso-subtitle {font-size: var(--ds-subheading); font-weight: var(--ds-semibold); margin-bottom: var(--ds-4);}
+body.design-system .iso-hero-figure {background: var(--ds-photo-surface);}
+body.design-system .iso-section {padding-top: var(--ds-8);}
+body.design-system .iso-core-parts>div {padding: var(--ds-6);}
+body.design-system .iso-application {padding-top: var(--ds-6); margin-top: var(--ds-8);}
+body.design-system .iso-section-nav, body.design-system .iso-application-nav {font-size: var(--ds-small); gap: var(--ds-3) var(--ds-6);}
+body.design-system .iso-measures-compact {gap: var(--ds-2) var(--ds-8);}
+body.design-system .iso-protocol {padding: var(--ds-6); margin-block: var(--ds-8);}
+/* Three legacy compact paragraphs have !important in isometrics.css. */
+body.design-system .iso-channel-note,
+body.design-system .iso-application-intro {font-size: var(--ds-secondary) !important; line-height: var(--ds-detail) !important;}
+body.design-system .iso-report-explanation {font-size: var(--ds-small) !important; line-height: var(--ds-detail) !important;}
+body.design-system .study-application {font-size: var(--ds-small) !important; line-height: 1.5 !important;}
+body.design-system .source-note,
+body.design-system .eyebrow {font-size: var(--ds-small) !important;}
+body.design-system .study-citation>a {font-size: var(--ds-reference);}
+body.design-system .study-list {gap: 0 var(--ds-8);}
+body.design-system .study-list>li {margin-bottom: var(--ds-6); padding-bottom: var(--ds-6);}
+/* Preserve the report geometry: athlete header = one panel, then two panels. */
+body.design-system .iso-report-pair {gap: var(--ds-6);}
+body.design-system .iso-athlete-panel {width: calc((100% - var(--ds-6))/2);}
+body.design-system .footer {font-size: var(--ds-small); padding-block: var(--ds-8);}
+body.design-system .source-footer>p {font-size: var(--ds-small); line-height: var(--ds-detail);}
+body.design-system .source-footer>p:first-child {font-size: var(--ds-secondary);}
+body.design-system .footer-bottom details p {font-size: var(--ds-small);}
+@media (max-width: 1000px) {
+  :root {--ds-gutter: 1.5rem; --ds-columns: var(--ds-8);}
+  body.design-system .header {gap: var(--ds-6);}
+  body.design-system .header nav {gap: var(--ds-4);}
+  body.design-system .research-topic, body.design-system .reverse-topic,
+  body.design-system .research-group, body.design-system .collaboration-row,
+  body.design-system .reverse-row {grid-template-columns: 1fr;}
+  body.design-system .reverse-topic .research-copy,
+  body.design-system .reverse-topic>.research-figure,
+  body.design-system .reverse-topic>.research-manuals,
+  body.design-system .reverse-row .collaboration-copy,
+  body.design-system .reverse-row>.collaboration-figure {grid-column: auto; grid-row: auto;}
+}
+@media (max-width: 700px) {
+  :root {
+    --ds-title: 2rem; --ds-brand-title: 2.25rem; --ds-section: 1.5rem;
+    --ds-subheading: 1.25rem; --ds-lead: 1.125rem; --ds-body: 1.0625rem;
+    --ds-gutter: 1.25rem; --ds-columns: var(--ds-6);
+  }
+  body.design-system .header {position: relative; padding-block: var(--ds-4);}
+  body.design-system .header nav {font-size: var(--ds-small); gap: var(--ds-2) var(--ds-4);}
+  body.design-system .header .language,
+  body.design-system .header .language-picker {position: absolute; top: var(--ds-4); right: 0; border-left: 0; padding-left: 0; margin: 0;}
+  body.design-system .identity {font-size: 1.25rem;}
+  body.design-system .breadcrumbs {padding-block: var(--ds-4);}
+  body.design-system .ds-title {margin-bottom: var(--ds-4);}
+  body.design-system .ds-section-title {margin-bottom: var(--ds-4);}
+  body.design-system .hero, body.design-system .about,
+  body.design-system .teaching {padding-block: var(--ds-8);}
+  body.design-system .personal-page, body.design-system .products-page,
+  body.design-system .lesson-page, body.design-system .course-page,
+  body.design-system .teaching-page {padding-bottom: var(--ds-12);}
+  body.design-system .traka {gap: var(--ds-4);}
+  body.design-system .research-topic, body.design-system .research-group,
+  body.design-system .collaboration-row, body.design-system .collaboration-feature {padding-block: var(--ds-8);}
+  body.design-system .lesson-layout, body.design-system .iso-hero {grid-template-columns: 1fr;}
+  body.design-system .lesson-section {margin-bottom: var(--ds-8);}
+  body.design-system .iso-setups {grid-template-columns: 1fr; gap: var(--ds-8);}
+  body.design-system .iso-setups article {display: block;}
+  body.design-system .iso-setups h4 {margin-top: var(--ds-4);}
+  body.design-system .iso-report-pair {gap: var(--ds-6);}
+  body.design-system .product-contact {padding: var(--ds-6);}
+}
+@media (max-width: 620px) {
+  body.design-system .iso-athlete-panel {width: 100%;}
+}
+@media (max-width: 360px) {
+  :root {--ds-gutter: 1rem;}
+}

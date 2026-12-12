@@ -8,8 +8,8 @@
   <title>Dragan Mirkov · local preview</title>
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
-</head>
-<body>
+<link rel="stylesheet" href="design-system.css" data-design-system="v1"><link rel="stylesheet" href="layout-system.css" data-layout-system="v1"><script src="layout-system.js" defer data-layout-system="v1"></script></head>
+<body class="design-system" data-template="home">
   <a class="skip" href="#sadrzaj">Skip to content</a>
   <header class="header wrap">
     <a class="identity" href="#" aria-label="Dragan Mirkov, home"><span>Dragan Mirkov</span></a>
@@ -23,14 +23,14 @@
   <main id="sadrzaj">
     <section class="hero wrap" aria-labelledby="glavni-naslov">
       <div class="hero-copy">
-        <p class="affiliation">Full Professor, Faculty of Sport and Physical Education, University of Belgrade</p>
-        <h1 id="glavni-naslov">Dragan Mirkov</h1>
-        <p class="main-thought">From measurement to decision in sport and exercise.</p>
-        <p class="intro">Throughout my career as a researcher and university professor, my focus has been on human physical fitness and methods for measuring it objectively and accurately. Collaboration with athletes, sports organizations, and the measurement equipment industry is an integral part of this work.</p>
+        <p class="affiliation ds-meta">Full Professor, Faculty of Sport and Physical Education, University of Belgrade</p>
+        <h1 id="glavni-naslov" class="ds-title">Dragan Mirkov</h1>
+        <p class="main-thought ds-subheading">From measurement to decision in sport and exercise.</p>
+        <p class="intro ds-lead">Throughout my career as a researcher and university professor, my focus has been on human physical fitness and methods for measuring it objectively and accurately. Collaboration with athletes, sports organizations, and the measurement equipment industry is an integral part of this work.</p>
       </div>
       <figure class="portrait">
         <img src="assets/predavanje_oks.jpg" width="1200" height="900" alt="Dragan Mirkov lecturing at the 3rd Sports Forum of the Olympic Committee of Serbia, Belgrade, 2025.">
-        <figcaption>Photo: Olympic Committee of Serbia</figcaption>
+        <figcaption class="ds-caption">Photo: Olympic Committee of Serbia</figcaption>
       </figure>
     </section>
 
@@ -42,7 +42,7 @@
 
     <section class="movement wrap" aria-label="Movement animations">
       <figure class="motion-figure">
-        <figcaption>Ground reaction force over time, relative to body weight, during sit-to-stand, squat and countermovement jump (schematic curves).</figcaption>
+        <figcaption class="ds-caption">Ground reaction force over time, relative to body weight, during sit-to-stand, squat and countermovement jump (schematic curves).</figcaption>
         <div class="video-stage">
           <div class="model-view">
           <video id="motion" muted playsinline preload="auto" width="1664" height="606" poster="assets/en/sts.jpg" aria-label="Sit-to-stand: model and ground reaction force" data-assets="assets/en/">
@@ -66,24 +66,24 @@
     <section class="teaching" id="nastava" aria-labelledby="nastava-naslov">
       <div class="wrap teaching-layout">
         <div class="teaching-intro">
-          <h2 id="nastava-naslov">Teaching</h2>
-          <p>The teaching section of this site is designed to help students of the Faculty of Sport and Physical Education follow classes and study for the courses they take. The material is organized by lesson: lectures, video lectures, exercises and data for independent work.</p>
+          <h2 id="nastava-naslov" class="ds-section-title">Teaching</h2>
+          <p class="ds-secondary">The teaching section of this site is designed to help students of the Faculty of Sport and Physical Education follow classes and study for the courses they take. The material is organized by lesson: lectures, video lectures, exercises and data for independent work.</p>
           <a class="text-link" href="en/teaching/index.html">All teaching materials</a>
         </div>
         <div class="course-list" aria-label="Courses">
-          <a href="predmeti/oit/index.html"><span class="course-level">Available in Serbian only</span><h3>Basics of Information Technology in Physical Education and Sport</h3></a>
-          <a href="predmeti/stat-ias/index.html"><span class="course-level">Available in Serbian only</span><h3>Introduction to Statistics in Physical Education and Sport</h3></a>
-          <a href="predmeti/isfvsp/index.html"><span class="course-level">Available in Serbian only</span><h3>Information Systems in Physical Education and Sport</h3></a>
-          <a href="en/courses/stat-das/index.html"><span class="course-level">Doctoral studies · 12 lessons · 3 with video</span><h3>Statistics in Physical Education and Sport</h3></a>
-          <a href="en/courses/data-collection/index.html"><span class="course-level">Doctoral studies, elective course · 5 lessons · in preparation</span><h3>Methods for Data Collection and Processing in Biomedical Research</h3></a>
-          <a href="predmeti/ossi/index.html"><span class="course-level">Available in Serbian only</span><h3>Osnove sportske statistike i informatike</h3></a>
+          <a href="predmeti/oit/index.html"><span class="course-level ds-meta">Available in Serbian only</span><h3 class="ds-item-title">Basics of Information Technology in Physical Education and Sport</h3></a>
+          <a href="predmeti/stat-ias/index.html"><span class="course-level ds-meta">Available in Serbian only</span><h3 class="ds-item-title">Introduction to Statistics in Physical Education and Sport</h3></a>
+          <a href="predmeti/isfvsp/index.html"><span class="course-level ds-meta">Available in Serbian only</span><h3 class="ds-item-title">Information Systems in Physical Education and Sport</h3></a>
+          <a href="en/courses/stat-das/index.html"><span class="course-level ds-meta">Doctoral studies · 12 lessons · 3 with video</span><h3 class="ds-item-title">Statistics in Physical Education and Sport</h3></a>
+          <a href="en/courses/data-collection/index.html"><span class="course-level ds-meta">Doctoral studies, elective course · 5 lessons · in preparation</span><h3 class="ds-item-title">Methods for Data Collection and Processing in Biomedical Research</h3></a>
+          <a href="predmeti/ossi/index.html"><span class="course-level ds-meta">Available in Serbian only</span><h3 class="ds-item-title">Osnove sportske statistike i informatike</h3></a>
         </div>
       </div>
     </section>
 
     <section class="about wrap" id="o-meni" aria-labelledby="o-meni-naslov">
-      <div><h2 id="o-meni-naslov">About</h2></div>
-      <div class="about-copy"><p>I hold a degree in physics, a master’s degree in biophysics, and a PhD with a thesis in biomechanics and motor control. Alongside my work at the University of Belgrade, I have held and continue to hold visiting professorships in biophysics and biomechanics at universities in Croatia and at the University of Giessen.</p><p>I conduct research at the Faculty of Sport and Physical Education, University of Belgrade, and collaborate with laboratories abroad. I also work with companies on the development and application of measurement systems in sport and rehabilitation, including testing protocols, data processing and interpretation of results.</p><a class="text-link" href="en/about/index.html">About</a></div>
+      <div><h2 id="o-meni-naslov" class="ds-section-title">About</h2></div>
+      <div class="about-copy"><p class="ds-secondary">I hold a degree in physics, a master’s degree in biophysics, and a PhD with a thesis in biomechanics and motor control. Alongside my work at the University of Belgrade, I have held and continue to hold visiting professorships in biophysics and biomechanics at universities in Croatia and at the University of Giessen.</p><p class="ds-secondary">I conduct research at the Faculty of Sport and Physical Education, University of Belgrade, and collaborate with laboratories abroad. I also work with companies on the development and application of measurement systems in sport and rehabilitation, including testing protocols, data processing and interpretation of results.</p><a class="text-link" href="en/about/index.html">About</a></div>
     </section>
   </main>
   <footer class="footer wrap">

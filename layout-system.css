@@ -1,0 +1,270 @@
+/* Composition templates v1: rhythm, media proportions and content grouping.
+   Typography belongs to design-system.css. No source image or graph is cropped. */
+:root {
+  --layout-section: 2rem;
+  --layout-related: 1rem;
+  --layout-columns: 2rem;
+  --layout-media: 20rem;
+  --layout-thumb: 7rem;
+}
+body.design-system .header {padding-block: 1.25rem;}
+body.design-system .breadcrumbs {padding-block: .75rem;}
+body.design-system :is(.personal-page,.products-page,.course-page,.teaching-page,.lesson-page) {padding-top: .75rem; padding-bottom: 2.5rem;}
+body.design-system .ds-title {margin-bottom: var(--layout-related);}
+body.design-system :is(.ds-section-title,.ds-body,.ds-lead) {margin-bottom: var(--layout-related);}
+body.design-system .ds-subheading {margin-bottom: .75rem;}
+body.design-system :is(.research-copy,.collaboration-copy,.about-copy,.layout-product-copy)>p:last-child {margin-bottom: 0;}
+body.design-system .ds-meta {margin-bottom: .75rem;}
+body.design-system .ds-caption {margin-top: .5rem;}
+
+/* Repeated navigation is a compact strip, independently scrollable on phones. */
+body.design-system .subject-switch {flex-wrap: nowrap; gap: 1.5rem; overflow-x: auto; padding-block: .625rem; scrollbar-width: thin;}
+body.design-system .subject-switch a {flex: 0 0 auto; max-width: 11rem; padding-block: .25rem;}
+body.design-system .subject-switch .nv {margin-top: .125rem; line-height: 1.4;}
+body.design-system .footer {padding-block: 1.25rem;}
+body.design-system .source-footer>p {margin: 0 0 .625rem;}
+body.design-system .source-footer>p:first-child {margin-bottom: .75rem;}
+body.design-system .layout-footer-note {border-top: 1px solid var(--ds-line); margin-top: .75rem; padding-top: .75rem; max-width: 70ch;}
+body.design-system .layout-footer-note summary {cursor: pointer; color: var(--ds-accent); font-size: var(--ds-small);}
+body.design-system .layout-footer-note p {font-size: var(--ds-small); line-height: var(--ds-detail); margin: .75rem 0 0;}
+
+/* Home: the introduction and portrait form one balanced opening. */
+body[data-template=home] .hero {grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); gap: var(--layout-columns); padding-block: var(--layout-section) 1.5rem;}
+body[data-template=home] .portrait {max-width: 28rem; justify-self: end;}
+body[data-template=home] .hero .affiliation {margin-bottom: .75rem;}
+body[data-template=home] .hero .intro {margin-bottom: 0;}
+body[data-template=home] .pathways a {padding-block: 1.25rem; gap: .5rem;}
+body[data-template=home] .movement {padding-block: 1.5rem;}
+body[data-template=home] .teaching {padding-block: var(--layout-section);}
+body[data-template=home] :is(.teaching-layout,.about) {grid-template-columns: minmax(0,1fr) minmax(0,1.6fr); gap: var(--layout-columns);}
+body[data-template=home] .about {padding-block: var(--layout-section);}
+body[data-template=home] .course-list a {padding-block: .75rem;}
+
+/* Course index and course page: compact, aligned rows, natural row heights. */
+body[data-template=teaching-index] .trake {display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 var(--layout-columns);}
+body[data-template=teaching-index] .traka {grid-template-columns: 6rem minmax(0,1fr); gap: var(--layout-related); align-items: start; padding-block: 1.25rem;}
+body[data-template=teaching-index] .traka .slika img {width: 6rem; height: auto;}
+body[data-template=teaching-index] .traka .nz {margin-bottom: .5rem;}
+body[data-template=teaching-index]>.teaching-page>h2 {margin-top: 1.5rem;}
+body[data-template=course] .course-hero {grid-template-columns: minmax(0,1fr) 14rem; gap: var(--layout-columns); padding-block: .5rem 1.5rem;}
+body[data-template=course] .course-hero .slika {max-width: 14rem; justify-self: end;}
+body[data-template=course] .course-hero .siv {margin: 0 0 .5rem;}
+body[data-template=course] .course-hero .uvod {margin-bottom: 0;}
+body[data-template=course] .course-page>h2 {margin-top: 1.5rem;}
+body[data-template=course] .put>li {grid-template-columns: 5rem minmax(0,1fr); gap: var(--layout-related); padding-block: var(--layout-related); min-height: 0;}
+body[data-template=course] .put li>a {grid-template-columns: minmax(0,1fr) var(--layout-thumb); gap: 0 1.5rem;}
+body[data-template=course] .put .prev img {width: var(--layout-thumb); height: auto; aspect-ratio: 16/9; object-fit: contain;}
+body[data-template=course] .put .nz {margin-bottom: .375rem;}
+body[data-template=course] .leg {margin-block: .75rem;}
+
+/* Lesson: short opening, useful sidebar, clear boundaries between actual tasks. */
+body[data-template=lesson] .lesson-page>.ds-title {margin-bottom: .75rem;}
+body[data-template=lesson] .lesson-page>:is(.istaknut,.napomena,.stari) {margin-bottom: 1.25rem;}
+body[data-template=lesson] .lesson-layout {grid-template-columns: 13rem minmax(0,1fr); gap: var(--layout-columns);}
+body[data-template=lesson] .lesson-section {margin-bottom: var(--layout-section);}
+body[data-template=lesson] .lesson-side {padding-top: .75rem;}
+body[data-template=lesson] .lesson-side li {margin-block: .5rem;}
+body[data-template=lesson] .section-nav {margin-top: var(--layout-related); padding-top: var(--layout-related); gap: .625rem;}
+body[data-template=lesson] .lesson-content .ds-section-title {margin-top: 1.5rem;}
+body[data-template=lesson] .lesson-content>.lesson-section:first-child>.ds-section-title {margin-top: 0;}
+body[data-template=lesson] .lesson-content .ds-subheading {margin-top: 1.25rem; margin-bottom: .75rem;}
+body[data-template=lesson] .poglavlja {margin-block: .75rem var(--layout-related);}
+body[data-template=lesson] .fajlovi {margin-block: var(--layout-related);}
+body[data-template=lesson] .fajlovi li {padding-block: .75rem;}
+
+/* Research and consulting: controlled image size, aligned starts, one section gap. */
+body[data-template=research] .research-intro,
+body[data-template=consulting] .consulting-intro {padding-bottom: var(--layout-related);}
+body[data-template=research] .research-intro>p,
+body[data-template=consulting] .consulting-intro>p {margin-bottom: var(--layout-related);}
+body[data-template=consulting] .consulting-intro>p:last-child,
+body[data-template=catalog] .products-intro>p:last-child {margin-bottom: 0;}
+body[data-template=research] .research-topic-nav {padding-block: .5rem var(--layout-related); gap: .5rem 1.5rem;}
+body[data-template=research] :is(.research-topic,.research-group),
+body[data-template=consulting] :is(.collaboration-row,.reverse-row) {grid-template-columns: minmax(0,1.2fr) minmax(0,.8fr); gap: var(--layout-columns); padding-block: var(--layout-section); align-items: start;}
+body[data-template=research] .reverse-topic {grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr);}
+body[data-template=consulting] .reverse-row {grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr);}
+body[data-template=research] .research-figure {max-width: 100%; justify-self: stretch;}
+body[data-template=research] .research-figure img {max-height: var(--layout-media); width: 100%; object-fit: contain;}
+body[data-template=research] .research-figure.portrait {max-width: 13rem; justify-self: center;}
+body[data-template=research] .research-figure.portrait img {max-height: 17rem; width: auto; max-width: 100%; margin-inline: auto;}
+body[data-template=research] .research-manuals {gap: var(--layout-related); max-width: 24rem; justify-self: center;}
+body[data-template=research] .research-manuals img {max-height: 16rem; width: auto; max-width: 100%;}
+body[data-template=research] .research-papers {margin-top: var(--layout-related); padding-top: .75rem;}
+body[data-template=research] .research-papers li {margin-bottom: var(--layout-related);}
+body[data-template=research] .two-point-method {padding: 1.5rem; align-self: start;}
+body[data-template=research] .two-point-method .method-value {margin-block: var(--layout-related) .5rem;}
+body[data-template=research] .two-point-method .method-context {margin-bottom: var(--layout-related);}
+/* Longer text with a diagram gets a full-width continuation below its opening. */
+body[data-template=research] .research-topic:has(.two-point-method) {row-gap: var(--layout-related);}
+body[data-template=research] .research-topic:has(.two-point-method) .research-copy {display: contents;}
+body[data-template=research] .research-topic:has(.two-point-method) .research-copy>* {grid-column: 1; margin-block: 0;}
+body[data-template=research] .research-topic:has(.two-point-method) .research-copy>p:nth-of-type(n+2),
+body[data-template=research] .research-topic:has(.two-point-method) .research-papers {grid-column: 1/-1;}
+body[data-template=research] .research-topic:has(.two-point-method) .two-point-method {grid-column: 2; grid-row: 1/span 3;}
+body[data-template=research] .research-collaboration {padding-block: var(--layout-section);}
+body[data-template=research] .research-profiles {padding-top: 1.5rem;}
+body[data-template=consulting] .collaboration-heading {padding: .5rem 0 var(--layout-related);}
+body[data-template=consulting] :is(.research-index,.collaboration-index) {margin-bottom: .75rem;}
+body[data-template=consulting] .collaboration-copy {max-width: none;}
+body[data-template=consulting] .collaboration-copy .product-overview-link {margin-top: var(--layout-related);}
+body[data-template=consulting] .chair-figure {max-width: 22rem; justify-self: end;}
+body[data-template=consulting] .chair-diptych {grid-template-columns: 1fr; gap: .1875rem; border: 0; background: transparent;}
+body[data-template=consulting] .chair-diptych img {height: auto;}
+body[data-template=consulting] .collaboration-figure img {max-height: var(--layout-media); object-fit: contain;}
+body[data-template=consulting] .collaboration-feature {padding-block: var(--layout-section);}
+body[data-template=consulting] .onescrin-gallery {grid-template-columns: minmax(0,1fr) minmax(0,1.3fr); gap: 1.5rem; margin-top: 1.5rem;}
+body[data-template=consulting] .course-reference {margin-top: 1.25rem; padding: var(--layout-related) 0 0 var(--layout-related);}
+body[data-template=consulting] .microsoft-note {padding-block: 1.5rem;}
+body[data-template=consulting] .consulting-contact {padding-top: 1.5rem; gap: var(--layout-columns);}
+
+/* Profile and bibliography: logical groups with a shared, readable baseline. */
+body[data-template=profile] .omeni {gap: 1.5rem var(--layout-columns);}
+body[data-template=profile] .omeni .blok {padding-top: var(--layout-related);}
+body[data-template=profile] .omeni li {margin-block: .375rem;}
+body[data-template=profile] .personal-body>.siv {margin-bottom: 1.5rem;}
+body[data-template=bibliography] .personal-body:has(.bibliography-list) {max-width: none;}
+body[data-template=bibliography] .personal-body h2 {margin-top: 1.5rem; padding-top: var(--layout-related);}
+body[data-template=bibliography] .bibliography-list {columns: 2; column-gap: 3rem; margin-block: var(--layout-related) 1.5rem;}
+body[data-template=bibliography] .bibliography-list>li {break-inside: avoid; margin-block: 0 var(--layout-related) !important;}
+body[data-template=bibliography] .personal-body>p {max-width: var(--ds-prose);}
+body[data-template=bibliography] .layout-profile-links {display: grid; grid-template-columns: 12rem minmax(0,1fr); gap: .5rem 1.5rem; border-top: 1px solid var(--ds-line); padding-top: var(--layout-related); margin-top: 1.5rem;}
+body[data-template=bibliography] .personal-body .layout-profile-links h2 {grid-column: 1; grid-row: 1/span 2; margin: 0; border: 0; padding: 0;}
+body[data-template=bibliography] .layout-profile-links p {grid-column: 2; margin: 0;}
+
+/* Catalog: short two-part opening; the shared system is still the primary card. */
+body[data-template=catalog] .products-page {display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,.8fr); gap: 1.5rem var(--layout-columns);}
+body[data-template=catalog] .products-page>* {grid-column: 1/-1;}
+body[data-template=catalog] .products-intro {grid-column: 1; max-width: none; margin: 0;}
+body[data-template=catalog] .product-history {grid-column: 2; margin: 0; padding: 0 0 0 1.5rem;}
+body[data-template=catalog] .product-history h2 {margin-top: 0;}
+body[data-template=catalog] .product-history p:last-of-type {margin-bottom: .75rem;}
+body[data-template=catalog] .product-grid {gap: 0 var(--layout-columns);}
+body[data-template=catalog] .product-card {padding-block: 1.5rem;}
+body[data-template=catalog] .product-card-primary {display: grid; grid-template-columns: minmax(0,.7fr) minmax(0,1.3fr); gap: var(--layout-columns); padding: 1.5rem; margin-bottom: .5rem;}
+body[data-template=catalog] .product-card-primary h2 {margin-block: .75rem 0;}
+body[data-template=catalog] .layout-card-copy p {margin-bottom: .75rem; max-width: none;}
+
+/* All instruments share one navigation and one product overview composition. */
+body[data-template=product] .product-layout {display: block;}
+body:is([data-template=product],[data-template=isometrics]) .product-navigation {position: static; display: flex; flex-flow: row nowrap; align-items: center; gap: 0 1.5rem; overflow-x: auto; scrollbar-width: thin; border-block: 1px solid var(--ds-line); padding-block: .5rem; margin-bottom: 1.5rem;}
+body:is([data-template=product],[data-template=isometrics]) .product-navigation a {flex: 0 0 auto; padding: .375rem 0; border: 0; background: none;}
+body:is([data-template=product],[data-template=isometrics]) .product-navigation .catalog-back {flex-basis: auto; width: auto; padding: .375rem 0;}
+body:is([data-template=product],[data-template=isometrics]) .product-navigation a[aria-current] {border: 0; background: none; text-decoration: underline; text-underline-offset: .35em;}
+body[data-template=product] .product-detail {max-width: none;}
+body[data-template=product] .layout-product-overview {display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,.8fr); gap: var(--layout-columns); align-items: start;}
+body[data-template=product] .layout-product-copy h2 {margin-top: 1.5rem;}
+body[data-template=product] .layout-product-media {display: grid; gap: var(--layout-related); padding-top: .25rem;}
+body[data-template=product] .product-figure {margin: 0; max-width: none;}
+body[data-template=product] .product-figure img {max-height: var(--layout-media); width: 100%; height: auto; object-fit: contain;}
+body[data-template=product] .layout-image-link {display: block;}
+body[data-template=product] .source-note {margin-top: var(--layout-related) !important;}
+body.design-system .product-studies {margin-top: 1.5rem; padding-top: 0; max-width: none;}
+body.design-system .study-list {gap: 0 1.5rem; margin-block: var(--layout-related);}
+body.design-system .study-list>li {padding-bottom: var(--layout-related); margin-bottom: var(--layout-related);}
+body.design-system .product-studies .study-list {display: grid; grid-template-columns: repeat(2,minmax(0,1fr));}
+body.design-system :is(.study-citation,.study-application) {margin-bottom: .5rem;}
+body.design-system .study-use {margin-bottom: 0;}
+body.design-system .product-contact {padding: 1.25rem 1.5rem; margin-block: 1.5rem 0;}
+body.design-system .product-contact p {margin-bottom: .75rem;}
+
+/* Isometrics applications: a portrait photo and its explanation form one card. */
+body[data-template=isometrics] .iso-hero {gap: var(--layout-columns); margin-bottom: 1.5rem;}
+body[data-template=isometrics] .iso-hero-figure {justify-self: center; max-width: 24rem;}
+body[data-template=isometrics] .iso-hero-figure img {max-height: 12rem;}
+body[data-template=isometrics] .iso-section-nav {padding-block: .75rem;}
+body[data-template=isometrics] .iso-section {padding-top: 1.5rem;}
+body[data-template=isometrics] .iso-core-parts>div {padding: var(--layout-related) 1.25rem;}
+body[data-template=isometrics] .iso-core-parts h3 {margin-bottom: .5rem;}
+body[data-template=isometrics] .iso-software {margin-top: 1.5rem; gap: 1.5rem; max-width: none;}
+body[data-template=isometrics] .iso-software figure {justify-self: end;}
+body[data-template=isometrics] .iso-application {margin-top: 1.5rem; padding-top: 1.5rem;}
+body[data-template=isometrics] .iso-application-nav {margin-bottom: var(--layout-related);}
+body[data-template=isometrics] .iso-setups {gap: 1.5rem;}
+body[data-template=isometrics] .iso-setups img {max-height: 12rem;}
+body[data-template=isometrics] .iso-chair-positions {max-width: none; margin-top: var(--layout-related); gap: 1.5rem;}
+body[data-template=isometrics] .iso-chair-position {display: grid; grid-template-columns: minmax(0,.42fr) minmax(0,.58fr); gap: 1.25rem; align-items: start;}
+body[data-template=isometrics] .iso-chair-position>a {background: transparent; padding: 0;}
+body[data-template=isometrics] .iso-chair-position img {width: auto; max-width: 100%; height: 17.5rem; object-fit: contain;}
+body[data-template=isometrics] .iso-chair-position figcaption {margin-top: 0;}
+body[data-template=isometrics] .iso-technical {margin-top: var(--layout-related); padding-block: .75rem;}
+body[data-template=isometrics] .iso-handgrip {gap: 1.5rem;}
+body[data-template=isometrics] .iso-handgrip figure {background: transparent; padding: 0;}
+body[data-template=isometrics] .iso-report-examples {margin-top: 1.5rem;}
+body[data-template=isometrics] .iso-protocol {margin-block: 1.5rem; padding: 1.25rem 1.5rem;}
+body.design-system .layout-outcomes summary {cursor: pointer; color: var(--ds-accent);}
+body.design-system .layout-outcomes summary h2 {display: inline; color: var(--ds-ink); margin: 0;}
+body.design-system .layout-outcomes[open] summary {margin-bottom: .75rem;}
+body.design-system .layout-context summary {cursor: pointer;}
+body.design-system .layout-context summary h2 {display: inline; margin: 0;}
+body.design-system .layout-context[open] summary {margin-bottom: .75rem;}
+
+@media (max-width: 1000px) {
+  :root {--layout-columns: 1.5rem;}
+  body[data-template=research] .reverse-topic .research-copy,
+  body[data-template=consulting] .reverse-row .collaboration-copy {grid-column: 2; grid-row: 1;}
+  body[data-template=research] .reverse-topic>:is(.research-figure,.research-manuals),
+  body[data-template=consulting] .reverse-row>.collaboration-figure {grid-column: 1; grid-row: 1;}
+  body[data-template=teaching-index] .trake {grid-template-columns: 1fr;}
+  body[data-template=bibliography] .bibliography-list {columns: 1;}
+}
+@media (max-width: 760px) {
+  body[data-template=research] :is(.research-topic,.reverse-topic,.research-group),
+  body[data-template=consulting] :is(.collaboration-row,.reverse-row),
+  body[data-template=product] .layout-product-overview {grid-template-columns: 1fr;}
+  body[data-template=research] .reverse-topic .research-copy,
+  body[data-template=research] .reverse-topic>:is(.research-figure,.research-manuals),
+  body[data-template=consulting] .reverse-row .collaboration-copy,
+  body[data-template=consulting] .reverse-row>.collaboration-figure {grid-column: auto; grid-row: auto;}
+  body[data-template=research] .research-figure {max-width: 30rem; justify-self: center;}
+  body[data-template=research] .research-figure.portrait img {max-height: 15rem;}
+  body[data-template=research] .research-topic:has(.two-point-method) .research-copy {display: block;}
+  body[data-template=research] .research-topic:has(.two-point-method) .research-copy>* {margin-bottom: var(--layout-related);}
+  body[data-template=research] .research-topic:has(.two-point-method) .two-point-method {grid-column: auto; grid-row: auto;}
+  body[data-template=consulting] .collaboration-figure {max-width: 32rem; justify-self: center;}
+  body[data-template=catalog] .products-page {grid-template-columns: 1fr;}
+  body[data-template=catalog] .product-history {grid-column: 1; padding-left: var(--layout-related);}
+  body[data-template=bibliography] .bibliography-list {columns: 1;}
+  body[data-template=bibliography] .layout-profile-links {grid-template-columns: 1fr; gap: .75rem;}
+  body[data-template=bibliography] .personal-body .layout-profile-links h2,
+  body[data-template=bibliography] .layout-profile-links p {grid-column: 1; grid-row: auto;}
+  body.design-system .product-studies .study-list {grid-template-columns: 1fr;}
+}
+@media (max-width: 700px) {
+  :root {--layout-section: 1.5rem; --layout-media: 16rem; --layout-columns: 1.25rem;}
+  body.design-system .header {padding-block: var(--layout-related);}
+  body.design-system .breadcrumbs {padding-block: .625rem;}
+  body.design-system .subject-switch {gap: 1.25rem; padding-block: .5rem;}
+  body.design-system .subject-switch a {flex: 0 0 auto; max-width: 9rem; padding-block: .25rem;}
+  body.design-system .subject-switch .nv {display: none;}
+  body[data-template=home] .hero {grid-template-columns: 1fr; padding-block: 1.5rem; gap: 1.25rem;}
+  body[data-template=home] .portrait {max-width: 24rem; justify-self: start;}
+  body[data-template=home] :is(.teaching-layout,.about) {grid-template-columns: 1fr; gap: var(--layout-related);}
+  body[data-template=home] .teaching, body[data-template=home] .about {padding-block: 1.5rem;}
+  body[data-template=teaching-index] .traka {grid-template-columns: 4.5rem minmax(0,1fr); gap: var(--layout-related); padding-block: var(--layout-related);}
+  body[data-template=teaching-index] .traka .slika img {width: 4.5rem;}
+  body[data-template=course] .course-hero {grid-template-columns: 1fr;}
+  body[data-template=course] .put>li {grid-template-columns: 1fr; gap: .375rem; padding-block: var(--layout-related);}
+  body[data-template=course] .put li>a {grid-template-columns: minmax(0,1fr) 5.5rem; gap: 0 .75rem;}
+  body[data-template=course] .put .prev img {width: 5.5rem;}
+  body[data-template=lesson] .lesson-layout {grid-template-columns: 1fr; gap: 1.25rem;}
+  body[data-template=lesson] .lesson-side {padding-top: .75rem;}
+  body[data-template=lesson] .lesson-side .lesson-section {margin-bottom: 0;}
+  body[data-template=lesson] .section-nav {padding-top: .75rem; margin-top: .75rem; gap: .5rem var(--layout-related);}
+  body[data-template=consulting] .onescrin-gallery {grid-template-columns: 1fr; gap: 1.25rem; margin-top: 1.25rem;}
+  body[data-template=consulting] :is(.microsoft-note,.collaboration-feature) {padding-block: 1.5rem;}
+  body[data-template=consulting] .consulting-contact {grid-template-columns: 1fr; gap: 1.25rem;}
+  body[data-template=profile] .omeni .istr ul {columns: 1;}
+  body[data-template=catalog] .product-card-primary {grid-template-columns: 1fr; gap: var(--layout-related); padding: 1.25rem;}
+  body[data-template=catalog] .product-card-primary h2 {margin-top: .5rem;}
+  body[data-template=isometrics] .iso-hero {grid-template-columns: 1fr; gap: var(--layout-related);}
+  body[data-template=isometrics] .iso-hero-figure {max-width: 20rem; justify-self: start;}
+  body[data-template=isometrics] .iso-software {grid-template-columns: 1fr; gap: var(--layout-related);}
+  body[data-template=isometrics] .iso-software figure {justify-self: start;}
+  body[data-template=isometrics] .iso-setups article {display: grid; grid-template-columns: minmax(0,.43fr) minmax(0,.57fr); gap: .5rem var(--layout-related); align-items: start;}
+  body[data-template=isometrics] .iso-setups article figure {grid-column: 1; grid-row: 1/span 2;}
+  body[data-template=isometrics] .iso-setups article>:is(h4,p) {grid-column: 2; margin-top: 0;}
+  body[data-template=isometrics] .iso-chair-positions {grid-template-columns: 1fr; gap: 1.5rem;}
+  body[data-template=isometrics] .iso-chair-position img {height: 16rem;}
+  body[data-template=isometrics] .iso-core-parts>div {padding: var(--layout-related);}
+}

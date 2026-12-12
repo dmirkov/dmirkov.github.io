@@ -24,7 +24,8 @@
 .reverse-row .collaboration-figure{grid-column:1;grid-row:1}
 .collaboration-feature{padding:52px 0 56px;border-top:1px solid var(--line)}
 .collaboration-feature>.collaboration-copy{max-width:760px}
-.onescrin-gallery{display:grid;grid-template-columns:.85fr 1.4fr;gap:30px;margin-top:32px;align-items:start}
+.onescrin-gallery{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:32px;align-items:start}
+.onescrin-gallery .backoffice-figure{grid-column:1/-1;width:100%;max-width:900px;justify-self:center}
 .figure-label{display:block;color:var(--ink);font-size:14px;font-weight:550;margin-bottom:3px}
 .course-reference{margin-top:28px;padding:22px 0 0 22px;border-top:1px solid var(--line);border-left:2px solid #b7cbd6;max-width:760px}
 .course-reference p{font-size:16px;line-height:1.75;margin:0 0 10px}

@@ -8,24 +8,24 @@
 <meta name="description" content="Kada su podaci prikupljeni, organizovani i prikazani, sledeći korak je da ih opišemo sa nekoliko brojeva: oko koje vrednosti se rezultati grupišu i koliko se rezultati unutar grupe međusobno razlikuju.">
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../../teaching.css">
-</head>
-<body>
+<link rel="stylesheet" href="../../../design-system.css" data-design-system="v1"><link rel="stylesheet" href="../../../layout-system.css" data-layout-system="v1"><script src="../../../layout-system.js" defer data-layout-system="v1"></script></head>
+<body class="design-system" data-template="lesson">
 <a class="skip" href="#sadrzaj">Pređi na sadržaj</a><header class="header wrap"><a class="identity" href="../../../sr/index.html">Dragan Mirkov</a><nav aria-label="Glavna navigacija"><a href="../../../nastava/index.html">Nastava</a><a href="../../../nauka/index.html">Nauka</a><a href="../../../savetovanje/index.html">Savetovanje</a><a href="../../../o-meni/index.html">O meni</a><a class="language" href="../../../index.html" hreflang="en" lang="en">English</a></nav></header><nav class="subject-switch wrap" aria-label="Predmeti"><a href="../../oit/index.html"><span class="nz">Informacione tehnologije</span><span class="nv">osnovne i integrisane</span></a><a href="../index.html" aria-current="page"><span class="nz">Uvod u statistiku</span><span class="nv">integrisane</span></a><a href="../../isfvsp/index.html"><span class="nz">Informacioni sistemi</span><span class="nv">master</span></a><a href="../../stat-das/index.html"><span class="nz">Statistika</span><span class="nv">doktorske</span></a><a href="../../prikupljanje-podataka/index.html"><span class="nz">Prikupljanje podataka</span><span class="nv">doktorske</span></a><a href="../../ossi/index.html"><span class="nz">IT i statistika za trenere</span><span class="nv">stručno osposobljavanje</span></a></nav><nav class="breadcrumbs wrap" aria-label="Putanja stranice"><a href="../../../sr/index.html">Početna</a><span class="sep">›</span><a href="../../../nastava/index.html">Nastava</a><span class="sep">›</span><a href="../index.html">Uvod u statistiku u fizičkom vaspitanju i sportu</a><span class="sep">›</span><span>Lekcija 3</span></nav>
 <main id="sadrzaj" class="wrap lesson-page">
-<h1 class="lek">Deskriptivni pokazatelji</h1>
-<p class="istaknut">Kada su podaci prikupljeni, organizovani i prikazani, sledeći korak je da ih opišemo sa nekoliko brojeva: oko koje vrednosti se rezultati grupišu i koliko se rezultati unutar grupe međusobno razlikuju.</p>
+<h1 class="lek ds-title">Deskriptivni pokazatelji</h1>
+<p class="istaknut ds-lead">Kada su podaci prikupljeni, organizovani i prikazani, sledeći korak je da ih opišemo sa nekoliko brojeva: oko koje vrednosti se rezultati grupišu i koliko se rezultati unutar grupe međusobno razlikuju.</p>
 <div class="lesson-layout">
-<aside class="lesson-side"><section class="lesson-section" id="odeljak-1"><h2>Posle ovog časa treba da znate</h2>
-<ul>
+<aside class="lesson-side"><section class="lesson-section" id="odeljak-1"><details class="layout-outcomes" open="open"><summary><h2 class="ds-note-title">Posle ovog časa treba da znate</h2>
+</summary><ul>
 <li>Odrediti mod, medijanu i aritmetičku sredinu</li>
 <li>Izabrati meru centralne tendencije</li>
 <li>Izračunati raspon i međukvartilnu razliku</li>
 <li>Izračunati varijansu i standardnu devijaciju</li>
 <li>Porediti disperziju koeficijentom varijacije</li>
 </ul>
-</section><nav class="section-nav" aria-label="Odeljci lekcije"><a href="#odeljak-2">Predavanje</a><a href="#odeljak-3">Vežba</a><a href="#odeljak-4">Domaći zadatak</a><a href="#odeljak-5">Dodatni materijal</a><a href="#odeljak-6">Literatura</a></nav></aside><div class="lesson-content">
-<section class="lesson-section" id="odeljak-2"><h2>Predavanje</h2>
-<video id="v-pred" controls preload="metadata" poster="naslov.jpg"><source src="https://video.draganmirkov.com/predmeti/stat-ias/n03/STAT_IAS_N03_Video_SR.mp4" type="video/mp4"><track kind="subtitles" srclang="sr" label="Srpski" src="titlovi.vtt"></video>
+</details></section><nav class="section-nav" aria-label="Odeljci lekcije"><a href="#odeljak-2">Predavanje</a><a href="#odeljak-3">Vežba</a><a href="#odeljak-4">Domaći zadatak</a><a href="#odeljak-5">Dodatni materijal</a><a href="#odeljak-6">Literatura</a></nav></aside><div class="lesson-content">
+<section class="lesson-section" id="odeljak-2"><h2 class="ds-section-title">Predavanje</h2>
+<video id="v-pred" controls preload="metadata" poster="naslov.jpg"><source src="https://video.draganmirkov.com/predmeti/stat-ias/n03/STAT_IAS_N03_Video_SR.mp4" type="video/mp4"><track kind="subtitles" srclang="sr" label="Srpski" src="titlovi.vtt"></track></source></video>
 <ul class="poglavlja">
 <li><a href="https://video.draganmirkov.com/predmeti/stat-ias/n03/STAT_IAS_N03_Video_SR.mp4#t=0" data-v="v-pred" data-t="0.0"><span class="t">0:00</span><span>Uvod</span></a></li>
 <li><a href="https://video.draganmirkov.com/predmeti/stat-ias/n03/STAT_IAS_N03_Video_SR.mp4#t=107" data-v="v-pred" data-t="106.8"><span class="t">1:47</span><span>Podaci</span></a></li>
@@ -38,54 +38,54 @@
 </ul>
 <ul class="fajlovi">
 <li>
-<a href="https://video.draganmirkov.com/predmeti/stat-ias/n03/STAT_IAS_N03_Video_SR.mp4" download>Video predavanja</a> <span class="vel">MP4, 22,4 MB</span>
+<a href="https://video.draganmirkov.com/predmeti/stat-ias/n03/STAT_IAS_N03_Video_SR.mp4" download>Video predavanja</a> <span class="vel ds-meta">MP4, 22,4 MB</span>
 </li>
 <li>
-<a href="STAT_IAS_N03_Prezentacija_SR.pdf" target="_blank" rel="noopener">Slajdovi predavanja</a> <span class="vel">PDF, 2,5 MB · <a href="STAT_IAS_N03_Prezentacija_SR.pdf" download>sačuvaj na računaru</a></span>
+<a href="STAT_IAS_N03_Prezentacija_SR.pdf" target="_blank" rel="noopener">Slajdovi predavanja</a> <span class="vel ds-meta">PDF, 2,5 MB · <a href="STAT_IAS_N03_Prezentacija_SR.pdf" download>sačuvaj na računaru</a></span>
 </li>
 </ul>
-<h3>Za poneti</h3>
+<h3 class="ds-subheading">Za poneti</h3>
 <ul>
 <li>Grupu opisuju dve mere, uvek zajedno</li>
 <li>Medijana: ordinalni podaci, ekstremni rezultati</li>
 <li>Inače: aritmetička sredina ± SD</li>
 <li>Uzorak: deli se sa N − 1</li>
 </ul>
-</section><section class="lesson-section" id="odeljak-3"><h2>Vežba</h2>
-<h3>Deskriptivni pokazatelji u Džamoviju (Jamovi)</h3>
-<video id="v-vezba-0" controls preload="metadata"><source src="https://video.draganmirkov.com/predmeti/stat-ias/n03/STAT_IAS_N03_Vezba_Jamovi_Video_SR.mp4" type="video/mp4"></video>
+</section><section class="lesson-section" id="odeljak-3"><h2 class="ds-section-title">Vežba</h2>
+<h3 class="ds-subheading">Deskriptivni pokazatelji u Džamoviju (Jamovi)</h3>
+<video id="v-vezba-0" controls preload="metadata"><source src="https://video.draganmirkov.com/predmeti/stat-ias/n03/STAT_IAS_N03_Vezba_Jamovi_Video_SR.mp4" type="video/mp4"></source></video>
 <ul class="fajlovi">
 <li>
-<a href="STAT_IAS_N03_Exercise_SR.pdf" target="_blank" rel="noopener">Zadatak vežbe</a> <span class="vel">PDF, 133 kB · <a href="STAT_IAS_N03_Exercise_SR.pdf" download>sačuvaj na računaru</a></span>
+<a href="STAT_IAS_N03_Exercise_SR.pdf" target="_blank" rel="noopener">Zadatak vežbe</a> <span class="vel ds-meta">PDF, 133 kB · <a href="STAT_IAS_N03_Exercise_SR.pdf" download>sačuvaj na računaru</a></span>
 </li>
 <li>
-<a href="STAT_IAS_N03_Dataset_SR.xlsx" download>Podaci</a> <span class="vel">Eksel (Excel), 8 kB</span>
+<a href="STAT_IAS_N03_Dataset_SR.xlsx" download>Podaci</a> <span class="vel ds-meta">Eksel (Excel), 8 kB</span>
 </li>
 <li>
-<a href="https://video.draganmirkov.com/predmeti/stat-ias/n03/STAT_IAS_N03_Vezba_Jamovi_Video_SR.mp4" download>Video: Deskriptivni pokazatelji u Džamoviju</a> <span class="vel">MP4, 11,7 MB</span>
+<a href="https://video.draganmirkov.com/predmeti/stat-ias/n03/STAT_IAS_N03_Vezba_Jamovi_Video_SR.mp4" download>Video: Deskriptivni pokazatelji u Džamoviju</a> <span class="vel ds-meta">MP4, 11,7 MB</span>
 </li>
 </ul>
-</section><section class="lesson-section" id="odeljak-4"><h2>Domaći zadatak</h2>
+</section><section class="lesson-section" id="odeljak-4"><h2 class="ds-section-title">Domaći zadatak</h2>
 <ul class="fajlovi">
 <li>
-<a href="STAT_IAS_N03_Homework_Assignment_SR.pdf" target="_blank" rel="noopener">Domaći zadatak</a> <span class="vel">PDF, 115 kB · <a href="STAT_IAS_N03_Homework_Assignment_SR.pdf" download>sačuvaj na računaru</a></span>
+<a href="STAT_IAS_N03_Homework_Assignment_SR.pdf" target="_blank" rel="noopener">Domaći zadatak</a> <span class="vel ds-meta">PDF, 115 kB · <a href="STAT_IAS_N03_Homework_Assignment_SR.pdf" download>sačuvaj na računaru</a></span>
 </li>
 <li>
-<a href="STAT_IAS_N03_Homework_Dataset_SR.xlsx" download>Podaci</a> <span class="vel">Eksel, 10 kB</span>
+<a href="STAT_IAS_N03_Homework_Dataset_SR.xlsx" download>Podaci</a> <span class="vel ds-meta">Eksel, 10 kB</span>
 </li>
 </ul>
-</section><section class="lesson-section" id="odeljak-5"><h2>Dodatni materijal</h2>
+</section><section class="lesson-section" id="odeljak-5"><h2 class="ds-section-title">Dodatni materijal</h2>
 <ul class="linkovi">
 <li><a href="https://docs.jamovi.org/analyses/jg_11_descriptive-analyses.html" target="_blank" rel="noopener">Deskriptivne analize u Džamoviju (dokumentacija, na engleskom)</a></li>
 <li><a href="../../stat-das/n01/index.html">Zašto programi daju različite percentile (Statistika, doktorske studije, lekcija 1)</a></li>
 <li><a href="https://www.learnstatswithjamovi.com/" target="_blank" rel="noopener">Navarro i Foxcroft, Learning statistics with jamovi (besplatna knjiga, na engleskom)</a></li>
 </ul>
-</section><section class="lesson-section" id="odeljak-6"><h2>Literatura</h2>
+</section><section class="lesson-section" id="odeljak-6"><h2 class="ds-section-title">Literatura</h2>
 <ul class="lit">
-<li>Dizdar, D. (2006). <i>Kvantitativne metode</i>. Kineziološki fakultet Sveučilišta u Zagrebu.</li>
-<li>Hyndman, R. J., &amp; Fan, Y. (1996). Sample quantiles in statistical packages. <i>The American Statistician</i>, <i>50</i>(4), 361–365. https://doi.org/10.1080/00031305.1996.10473566</li>
-<li>Mandić, R., Knežević, O. M., Mirkov, D. M., &amp; Jarić, S. (2016). Control strategy of maximum vertical jumps: The preferred countermovement depth may not be fully optimized for jump height. <i>Journal of Human Kinetics</i>, <i>52</i>, 85–94. https://doi.org/10.1515/hukin-2015-0196</li>
-<li>Weir, J. P., &amp; Vincent, W. J. (2021). <i>Statistics in kinesiology</i> (5th ed.). Human Kinetics.</li>
+<li class="ds-reference">Dizdar, D. (2006). <i>Kvantitativne metode</i>. Kineziološki fakultet Sveučilišta u Zagrebu.</li>
+<li class="ds-reference">Hyndman, R. J., &amp; Fan, Y. (1996). Sample quantiles in statistical packages. <i>The American Statistician</i>, <i>50</i>(4), 361–365. https://doi.org/10.1080/00031305.1996.10473566</li>
+<li class="ds-reference">Mandić, R., Knežević, O. M., Mirkov, D. M., &amp; Jarić, S. (2016). Control strategy of maximum vertical jumps: The preferred countermovement depth may not be fully optimized for jump height. <i>Journal of Human Kinetics</i>, <i>52</i>, 85–94. https://doi.org/10.1515/hukin-2015-0196</li>
+<li class="ds-reference">Weir, J. P., &amp; Vincent, W. J. (2021). <i>Statistics in kinesiology</i> (5th ed.). Human Kinetics.</li>
 </ul>
 </section>
 </div>
@@ -95,8 +95,8 @@
 <footer class="footer wrap source-footer">
 <p>Kontakt: <a href="mailto:dragan.mirkov@fsfv.bg.ac.rs">dragan.mirkov@fsfv.bg.ac.rs</a></p>
 <p>Materijali: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.sr-Latn" rel="license">CC BY-NC-SA 4.0</a>. Materijali smeju da se koriste, dele i prerađuju uz navođenje autora, samo u nekomercijalne svrhe i pod istom licencom.</p>
-<p>Upotreba veštačke inteligencije: autor je vodio izradu sajta i materijala od ideje do gotovog sadržaja — osmislio ih je, postavio pravila pisanja i upotrebe jezika i proverio svaki deo. Kao pomoć su korišćeni Claude Code (Anthropic) i Codex (OpenAI), asistenti zasnovani na veštačkoj inteligenciji: za pisanje programa kojima su napravljeni sajt, slajdovi, slike i dokumenti, za predloge teksta i za jezičku proveru po pravilima autora. Za sadržaj odgovara autor. Napomena se odnosi na sajt i na materijale izrađene od 2026. godine.</p>
-</footer>
+<details class="layout-footer-note"><summary>Upotreba veštačke inteligencije:</summary><p> autor je vodio izradu sajta i materijala od ideje do gotovog sadržaja — osmislio ih je, postavio pravila pisanja i upotrebe jezika i proverio svaki deo. Kao pomoć su korišćeni Claude Code (Anthropic) i Codex (OpenAI), asistenti zasnovani na veštačkoj inteligenciji: za pisanje programa kojima su napravljeni sajt, slajdovi, slike i dokumenti, za predloge teksta i za jezičku proveru po pravilima autora. Za sadržaj odgovara autor. Napomena se odnosi na sajt i na materijale izrađene od 2026. godine.</p>
+</details></footer>
 <script src="../../../lesson.js" defer></script>
 </body>
 </html>
