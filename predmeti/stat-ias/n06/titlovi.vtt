@@ -1,0 +1,521 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:01.400
+Dobar dan.
+
+2
+00:00:01.640 --> 00:00:06.840
+Ovo je šesta lekcija kursa Uvod u statistiku u fizičkom vaspitanju i sportu.
+
+3
+00:00:06.880 --> 00:00:12.680
+Tema je regresija: kako iz rezultata jednog testa predvidimo rezultat drugog testa,
+
+4
+00:00:12.760 --> 00:00:14.760
+i koliko pri tome grešimo.
+
+5
+00:00:14.800 --> 00:00:17.800
+Nadovezujemo se na prethodnu lekciju o korelaciji.
+
+6
+00:00:19.762 --> 00:00:21.282
+Čas ima četiri dela.
+
+7
+00:00:21.682 --> 00:00:25.842
+Prvi: regresiona prava, pravilo po kome predviđamo.
+
+8
+00:00:27.797 --> 00:00:30.517
+Drugi: regresija u Džamoviju.
+
+9
+00:00:32.487 --> 00:00:38.007
+Treći: predviđanje za jednog ispitanika i razlika između izmerenog i predviđenog
+
+10
+00:00:38.087 --> 00:00:38.967
+rezultata.
+
+11
+00:00:40.913 --> 00:00:43.953
+I četvrti: koliko predviđanje greši.
+
+12
+00:00:45.918 --> 00:00:51.038
+Posle ovog časa treba da znate šta je zavisna, a šta nezavisna varijabla.
+
+13
+00:00:52.985 --> 00:00:57.705
+Treba da umete da izračunate nagib i odsečak iz koeficijenta korelacije,
+
+14
+00:00:57.905 --> 00:01:03.305
+standardnih devijacija i aritmetičkih sredina, i da kažete šta svaki od njih znači.
+
+15
+00:01:05.251 --> 00:01:09.971
+Da izračunate predviđenu vrednost za jednog ispitanika i njegov rezidual.
+
+16
+00:01:11.927 --> 00:01:16.007
+I da objasnite šta kazuje standardna devijacija reziduala.
+
+17
+00:01:17.976 --> 00:01:20.536
+Kad je greška predviđanja prihvatljivo mala,
+
+18
+00:01:20.616 --> 00:01:24.776
+vrednost jedne varijable možemo da predvidimo iz vrednosti druge.
+
+19
+00:01:24.896 --> 00:01:30.536
+Varijablu koju predviđamo zovemo zavisnom, a onu iz koje predviđamo, nezavisnom.
+
+20
+00:01:30.616 --> 00:01:36.456
+Nazivi ne znače da jedna varijabla uzrokuje drugu; kažu samo šta iz čega predviđamo.
+
+21
+00:01:38.419 --> 00:01:41.459
+To je korisno kad je jednu varijablu lako izmeriti,
+
+22
+00:01:41.499 --> 00:01:46.659
+a drugu teško: vreme trčanja na dva zapeta četiri kilometra izmerimo lako,
+
+23
+00:01:46.739 --> 00:01:51.299
+a maksimalnu potrošnju kiseonika samo uz analizator izdahnutih gasova,
+
+24
+00:01:51.379 --> 00:01:52.819
+najčešće u laboratoriji.
+
+25
+00:01:54.786 --> 00:01:59.986
+Primer iz udžbenika Weira i Vincenta: petnaest rvača, srednjoškolaca.
+
+26
+00:02:00.066 --> 00:02:03.346
+Nezavisna varijabla je broj sklekova za dva minuta.
+
+27
+00:02:03.426 --> 00:02:05.906
+Zavisna varijabla je vreme, u sekundama,
+
+28
+00:02:05.986 --> 00:02:10.946
+tokom kog drže stisak šake silom od pedeset odsto sopstvene najveće izometrijske
+
+29
+00:02:11.106 --> 00:02:13.186
+sile, dok ne mogu da ga održe.
+
+30
+00:02:15.150 --> 00:02:21.070
+Koeficijent korelacije je nula zapeta osam četiri pet: ko uradi više sklekova,
+
+31
+00:02:21.150 --> 00:02:22.990
+uglavnom duže drži stisak.
+
+32
+00:02:25.039 --> 00:02:30.159
+Kroz tačke provlačimo pravu koja im najbolje odgovara, regresionu pravu.
+
+33
+00:02:30.199 --> 00:02:35.359
+Njena jednačina kaže: predviđena vrednost zavisne varijable jednaka je proizvodu
+
+34
+00:02:35.439 --> 00:02:39.839
+nagiba i vrednosti nezavisne varijable, uvećanom za odsečak.
+
+35
+00:02:39.919 --> 00:02:43.439
+Predviđenu vrednost obeležavamo slovom Y sa kapicom,
+
+36
+00:02:43.479 --> 00:02:46.079
+da je razlikujemo od izmerene vrednosti.
+
+37
+00:02:46.119 --> 00:02:50.559
+Prava je postavljena tako da je zbir kvadrata vertikalnih rastojanja tačaka od
+
+38
+00:02:50.639 --> 00:02:52.479
+prave najmanji mogući.
+
+39
+00:02:54.442 --> 00:02:59.722
+Nagib je koeficijent korelacije pomnožen količnikom standardne devijacije zavisne i
+
+40
+00:02:59.802 --> 00:03:05.562
+standardne devijacije nezavisne varijable: nula zapeta osam četiri pet puta deset
+
+41
+00:03:05.642 --> 00:03:10.042
+zapeta devet tri, podeljeno sa dvanaest zapeta sedam tri.
+
+42
+00:03:10.122 --> 00:03:15.082
+To je nula zapeta sedam dva šest sekunde po skleku: od dva rvača,
+
+43
+00:03:15.162 --> 00:03:19.962
+onaj koji je uradio sklek više ima predviđeni izdržaj duži za oko tri četvrtine
+
+44
+00:03:20.042 --> 00:03:21.002
+sekunde.
+
+45
+00:03:21.082 --> 00:03:26.042
+Nagib opisuje razliku između rvača; ne kazuje koliko bi se izdržaj jednog rvača
+
+46
+00:03:26.122 --> 00:03:28.922
+produžio kad bi on uradio sklek više.
+
+47
+00:03:29.002 --> 00:03:31.482
+Na slici: deset sklekova više,
+
+48
+00:03:31.562 --> 00:03:35.242
+sedam zapeta dva šest sekunde duži predviđeni izdržaj.
+
+49
+00:03:37.193 --> 00:03:42.153
+Odsečak je predviđena vrednost za nula sklekova; na slici je to mesto gde prava
+
+50
+00:03:42.233 --> 00:03:44.073
+seče vertikalnu osu.
+
+51
+00:03:44.153 --> 00:03:49.113
+Računamo ga tako što od aritmetičke sredine zavisne varijable oduzmemo proizvod
+
+52
+00:03:49.153 --> 00:03:55.273
+nagiba i aritmetičke sredine nezavisne varijable: dvanaest zapeta osam šest sekunde.
+
+53
+00:03:57.243 --> 00:04:00.523
+Odsečak je predviđeni izdržaj za nula sklekova.
+
+54
+00:04:00.603 --> 00:04:04.043
+Nijedan rvač nije uradio manje od trideset pet sklekova,
+
+55
+00:04:04.083 --> 00:04:07.243
+pa odsečak nije predviđanje koje podaci podržavaju,
+
+56
+00:04:07.323 --> 00:04:09.643
+nego vrednost na produžetku prave.
+
+57
+00:04:09.723 --> 00:04:14.203
+Ne predviđamo izvan raspona vrednosti nezavisne varijable iz kog smo izračunali
+
+58
+00:04:14.243 --> 00:04:15.083
+jednačinu.
+
+59
+00:04:17.033 --> 00:04:21.833
+Regresiona prava je pravilo za predviđanje: iz nezavisne varijable predviđa
+
+60
+00:04:21.913 --> 00:04:22.953
+zavisnu.
+
+61
+00:04:23.033 --> 00:04:28.473
+Nagib opisuje odnos u rasponu podataka; odsečak je često vrednost na produžetku
+
+62
+00:04:28.553 --> 00:04:30.473
+prave, daleko izvan njega.
+
+63
+00:04:32.433 --> 00:04:38.273
+U Džamoviju, na kartici Analyses, biramo Regression, pa Linear Regression.
+
+64
+00:04:38.353 --> 00:04:44.113
+Zavisna varijabla, izdržaj, ide u polje Dependent Variable, a nezavisna varijabla,
+
+65
+00:04:44.193 --> 00:04:46.833
+broj sklekova, u polje Covariates.
+
+66
+00:04:48.801 --> 00:04:54.401
+U tabeli Model Coefficients, u koloni Estimate, red Intercept je odsečak,
+
+67
+00:04:54.481 --> 00:04:58.961
+dvanaest zapeta osam pet devet, a red sa sklekovima je nagib,
+
+68
+00:04:59.041 --> 00:05:01.361
+nula zapeta sedam dva šest.
+
+69
+00:05:01.441 --> 00:05:03.761
+To su brojevi koje smo izračunali ručno.
+
+70
+00:05:03.801 --> 00:05:06.241
+Ostale kolone tabele ovde ne koristimo.
+
+71
+00:05:08.198 --> 00:05:13.478
+Tačkasti dijagram sa pravom dobijamo na kartici Analyses, u meniju Exploration,
+
+72
+00:05:13.598 --> 00:05:15.478
+analiza Scatter Plot.
+
+73
+00:05:15.558 --> 00:05:20.038
+Broj sklekova stavimo na osu X, a izdržaj na osu Y.
+
+74
+00:05:22.006 --> 00:05:27.286
+U delu Regression Line uključimo Show line, a Method ostavimo na Linear.
+
+75
+00:05:27.526 --> 00:05:30.726
+Interval pouzdanosti oko prave, Confidence interval,
+
+76
+00:05:30.966 --> 00:05:34.086
+isključimo; o njemu ne govorimo u ovoj lekciji.
+
+77
+00:05:34.166 --> 00:05:36.966
+Džamovi crta istu pravu koju smo izračunali.
+
+78
+00:05:38.922 --> 00:05:41.882
+Za rvača koji je uradio četrdeset tri skleka,
+
+79
+00:05:42.002 --> 00:05:47.162
+predviđeni izdržaj je nula zapeta sedam dva šest tri puta četrdeset tri,
+
+80
+00:05:47.402 --> 00:05:53.482
+plus dvanaest zapeta osam pet devet: četrdeset četiri zapeta nula devet sekunde.
+
+81
+00:05:53.562 --> 00:05:58.602
+Računamo sa više decimala nagiba i odsečka, da zaokruživanje ne pomeri rezultat.
+
+82
+00:05:58.682 --> 00:06:03.082
+Na dijagramu: od četrdeset tri skleka idemo naviše do prave,
+
+83
+00:06:03.122 --> 00:06:05.242
+pa vodoravno do vertikalne ose.
+
+84
+00:06:07.201 --> 00:06:10.161
+Taj rvač je izdržao šezdeset sekundi.
+
+85
+00:06:10.241 --> 00:06:15.361
+Razlika između izmerene i predviđene vrednosti je rezidual: greška predviđanja za
+
+86
+00:06:15.441 --> 00:06:16.801
+tog ispitanika.
+
+87
+00:06:16.841 --> 00:06:20.081
+Ovde je plus petnaest zapeta devet jedan sekunde,
+
+88
+00:06:20.161 --> 00:06:25.201
+rezidual najveći po apsolutnoj vrednosti u uzorku: izdržao je mnogo duže nego što
+
+89
+00:06:25.281 --> 00:06:27.601
+prava predviđa za njegov broj sklekova.
+
+90
+00:06:29.550 --> 00:06:34.750
+Svaki ispitanik ima svoj rezidual: pozitivan kad je tačka iznad prave,
+
+91
+00:06:34.830 --> 00:06:36.830
+negativan kad je ispod nje.
+
+92
+00:06:36.910 --> 00:06:38.910
+Zbir svih reziduala je nula,
+
+93
+00:06:38.990 --> 00:06:42.430
+kao što je nula i zbir odstupanja od aritmetičke sredine.
+
+94
+00:06:44.376 --> 00:06:49.656
+Rezidual je greška predviđanja za jednog ispitanika: razlika između onoga što je
+
+95
+00:06:49.736 --> 00:06:52.456
+izmereno i onoga što prava predviđa.
+
+96
+00:06:54.422 --> 00:06:59.222
+Koliko su reziduali veliki, opisuje standardna devijacija reziduala.
+
+97
+00:06:59.302 --> 00:07:03.782
+Računa se slično standardnoj devijaciji: kvadrate reziduala saberemo,
+
+98
+00:07:03.862 --> 00:07:08.262
+zbir podelimo brojem ispitanika umanjenim za dva i korenujemo.
+
+99
+00:07:08.342 --> 00:07:10.662
+Delimo brojem ispitanika umanjenim za dva,
+
+100
+00:07:10.742 --> 00:07:15.622
+jer smo iz istih podataka izračunali dva broja, nagib i odsečak.
+
+101
+00:07:15.662 --> 00:07:20.982
+Za rvače je standardna devijacija reziduala šest zapeta nula šest sekunde: toliko
+
+102
+00:07:21.062 --> 00:07:23.782
+pojedinci tipično odstupaju od predviđanja.
+
+103
+00:07:25.731 --> 00:07:30.451
+Koeficijent determinacije znate iz prethodne lekcije: to je kvadrat koeficijenta
+
+104
+00:07:30.531 --> 00:07:34.131
+korelacije, ovde nula zapeta sedam jedan.
+
+105
+00:07:34.211 --> 00:07:39.171
+Broj sklekova i izdržaj stiska dele sedamdeset jedan odsto varijanse; to nije
+
+106
+00:07:39.251 --> 00:07:40.691
+tvrdnja o uzroku.
+
+107
+00:07:40.771 --> 00:07:43.891
+Što je korelacija jača, to su tačke bliže pravoj,
+
+108
+00:07:43.931 --> 00:07:47.571
+a reziduali manji u odnosu na rasipanje zavisne varijable.
+
+109
+00:07:49.518 --> 00:07:53.198
+U tabeli Model Fit Measures, u koloni R na kvadrat,
+
+110
+00:07:53.278 --> 00:07:58.438
+stoji nula zapeta sedam jedan pet: to je koeficijent determinacije.
+
+111
+00:07:58.718 --> 00:08:02.078
+Standardnu devijaciju reziduala Džamovi ne prikazuje,
+
+112
+00:08:02.158 --> 00:08:07.198
+ali u delu Model Fit možemo da uključimo koren srednjeg kvadrata reziduala: pet
+
+113
+00:08:07.278 --> 00:08:09.198
+zapeta šest četiri sekunde.
+
+114
+00:08:09.598 --> 00:08:13.678
+On se dobija deljenjem zbira kvadrata reziduala brojem ispitanika,
+
+115
+00:08:13.758 --> 00:08:16.638
+a ne brojem umanjenim za dva, i korenovanjem,
+
+116
+00:08:16.718 --> 00:08:19.358
+pa je manji od standardne devijacije reziduala.
+
+117
+00:08:21.323 --> 00:08:26.443
+Preračunavanje je jednostavno: koren srednjeg kvadrata reziduala pomnožimo korenom
+
+118
+00:08:26.523 --> 00:08:30.763
+iz količnika broja ispitanika i broja ispitanika umanjenog za dva,
+
+119
+00:08:30.843 --> 00:08:33.003
+ovde petnaest i trinaest.
+
+120
+00:08:33.056 --> 00:08:37.683
+Dobijamo šest zapeta nula šest sekunde, isto kao u ručnom računu.
+
+121
+00:08:37.963 --> 00:08:42.763
+U izveštaju navodimo standardnu devijaciju reziduala; ako navodimo koren srednjeg
+
+122
+00:08:42.843 --> 00:08:45.803
+kvadrata reziduala, uvek pod njegovim imenom.
+
+123
+00:08:47.774 --> 00:08:52.574
+Standardna devijacija reziduala kazuje koliko predviđanje za pojedinca tipično
+
+124
+00:08:52.694 --> 00:08:57.774
+greši, a to zavisi od jačine korelacije i od rasipanja zavisne varijable.
+
+125
+00:08:59.727 --> 00:09:05.007
+Zapamtite: regresiona prava predviđa zavisnu varijablu iz nezavisne.
+
+126
+00:09:06.977 --> 00:09:11.857
+Nagib kaže za koliko se razlikuju predviđene vrednosti dva ispitanika čije se
+
+127
+00:09:11.937 --> 00:09:15.617
+vrednosti nezavisne varijable razlikuju za jednu jedinicu.
+
+128
+00:09:17.571 --> 00:09:21.891
+Rezidual je razlika između izmerenog i predviđenog rezultata.
+
+129
+00:09:23.856 --> 00:09:29.696
+Standardna devijacija reziduala kaže koliko predviđanje za pojedinca tipično greši.
+
+130
+00:09:31.655 --> 00:09:36.215
+I ne predviđamo izvan raspona izmerenih vrednosti nezavisne varijable.

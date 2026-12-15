@@ -1,0 +1,1113 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:01.400
+Dobar dan.
+
+2
+00:00:01.640 --> 00:00:07.080
+Ovo je deveta lekcija kursa Uvod u statistiku u fizičkom vaspitanju i sportu.
+
+3
+00:00:07.160 --> 00:00:10.280
+Do sada smo poredili aritmetičke sredine merenja.
+
+4
+00:00:10.360 --> 00:00:14.760
+Danas su na redu podaci koje ne merimo, nego brojimo ili rangiramo.
+
+5
+00:00:16.706 --> 00:00:18.866
+Lekcija ima pet delova.
+
+6
+00:00:18.986 --> 00:00:21.666
+Prvi: kada podatak nije merenje.
+
+7
+00:00:23.617 --> 00:00:28.897
+Drugi: hi-kvadrat test, koji poredi dobijene i očekivane učestalosti.
+
+8
+00:00:30.946 --> 00:00:34.546
+Treći: hi-kvadrat test u tabeli kontingencije,
+
+9
+00:00:34.599 --> 00:00:37.026
+kada imamo dve varijable sa kategorijama.
+
+10
+00:00:38.980 --> 00:00:42.340
+Četvrti: testovi za podatke koji su rangovi.
+
+11
+00:00:44.376 --> 00:00:47.256
+I peti: sve to u Džamoviju.
+
+12
+00:00:49.224 --> 00:00:54.504
+Posle ovog časa treba da znate kada podatak brojimo ili rangiramo umesto da ga
+
+13
+00:00:54.584 --> 00:00:55.224
+merimo.
+
+14
+00:00:57.180 --> 00:00:59.500
+Šta poredi hi-kvadrat test.
+
+15
+00:01:01.452 --> 00:01:04.172
+Kako se računa očekivana učestalost.
+
+16
+00:01:06.143 --> 00:01:10.303
+I koji test rangova zamenjuje test koji već znate: korelaciju,
+
+17
+00:01:10.343 --> 00:01:12.543
+t-test i analizu varijanse.
+
+18
+00:01:14.491 --> 00:01:17.691
+Nastavnik plivanja predaje kraul na dva načina.
+
+19
+00:01:17.771 --> 00:01:24.011
+Jedna grupa uči deo po deo: prvo rad nogu, pa zaveslaj, pa disanje, pa sve zajedno.
+
+20
+00:01:24.331 --> 00:01:27.291
+Druga grupa od početka pliva celu tehniku.
+
+21
+00:01:29.238 --> 00:01:33.958
+Posle petnaest nedelja nezavisni stručnjak je tehniku svakog učenika ocenio kao
+
+22
+00:01:34.038 --> 00:01:36.518
+dobru, srednju ili lošu.
+
+23
+00:01:36.678 --> 00:01:40.198
+Stubovi pokazuju koliko je učenika dobilo koju ocenu.
+
+24
+00:01:42.158 --> 00:01:46.558
+Nastavnik pita: koji metod daje više učenika sa dobrom tehnikom?
+
+25
+00:01:47.038 --> 00:01:50.718
+Primer je iz udžbenika Weira i Vincenta, šesnaesto poglavlje.
+
+26
+00:01:52.673 --> 00:01:55.393
+Setite se skala merenja iz prve lekcije.
+
+27
+00:01:55.473 --> 00:01:58.993
+Do sada smo radili sa merenjima: broj ima jedinicu,
+
+28
+00:01:59.073 --> 00:02:02.353
+a razmak od jednog centimetra svuda znači isto.
+
+29
+00:02:04.313 --> 00:02:08.073
+Rang je mesto u poretku: prvi, drugi, treći.
+
+30
+00:02:08.153 --> 00:02:09.913
+To je ordinalna skala.
+
+31
+00:02:09.993 --> 00:02:13.033
+Znamo ko je bolji, ali ne znamo za koliko.
+
+32
+00:02:14.985 --> 00:02:20.185
+Kategorija je grupa bez broja: pol, vrsta sporta, ocena tehnike.
+
+33
+00:02:20.265 --> 00:02:22.025
+To je nominalna skala.
+
+34
+00:02:22.065 --> 00:02:26.585
+Ocena tehnike ima redosled, ali je ovde posmatramo kao kategoriju.
+
+35
+00:02:26.665 --> 00:02:29.705
+Učenike samo svrstamo u grupe i prebrojimo ih.
+
+36
+00:02:31.666 --> 00:02:36.226
+Za merenja već imamo testove: t-test i analizu varijanse.
+
+37
+00:02:36.466 --> 00:02:38.706
+Oni porede aritmetičke sredine.
+
+38
+00:02:40.667 --> 00:02:43.947
+Za rangove aritmetička sredina nema isti smisao,
+
+39
+00:02:44.027 --> 00:02:48.640
+jer razmak između prvog i drugog mesta ne mora biti isti kao između drugog i
+
+40
+00:02:48.667 --> 00:02:49.707
+trećeg.
+
+41
+00:02:49.787 --> 00:02:52.827
+Zato postoje testovi koji porede same rangove.
+
+42
+00:02:54.788 --> 00:02:57.988
+A kod kategorija aritmetičke sredine nema.
+
+43
+00:02:58.068 --> 00:03:01.908
+Imamo učestalosti: koliko je učenika u kojoj grupi.
+
+44
+00:03:01.958 --> 00:03:04.278
+Njih poredi hi-kvadrat test.
+
+45
+00:03:06.230 --> 00:03:10.710
+Kada podatke brojimo ili rangiramo, ne poredimo aritmetičke sredine,
+
+46
+00:03:10.790 --> 00:03:13.030
+nego učestalosti ili rangove.
+
+47
+00:03:14.996 --> 00:03:17.876
+Počnimo jednostavnijim primerom iz istog poglavlja.
+
+48
+00:03:18.356 --> 00:03:23.396
+Katedra fizičkog vaspitanja dogovorila je raspodelu ocena: deset odsto najviših
+
+49
+00:03:23.476 --> 00:03:27.796
+ocena, trideset odsto sledećih, trideset pet odsto srednjih,
+
+50
+00:03:27.836 --> 00:03:31.396
+dvadeset odsto nižih i pet odsto najnižih.
+
+51
+00:03:31.436 --> 00:03:36.196
+U knjizi su ocene slovne; mi ih pišemo brojevima, od pet do jedan.
+
+52
+00:03:38.155 --> 00:03:43.115
+Jedan nastavnik je za godinu dana ocenio sto četrdeset jedan studenta.
+
+53
+00:03:43.195 --> 00:03:46.795
+Stubovi pokazuju koliko je studenata dobilo koju ocenu.
+
+54
+00:03:48.750 --> 00:03:54.430
+Pitanje šefa katedre: da li se ocene ovog nastavnika razlikuju od pravila više nego
+
+55
+00:03:54.470 --> 00:03:56.590
+što bi se razlikovale samo slučajno?
+
+56
+00:03:58.560 --> 00:04:01.040
+Dobijena učestalost, sa oznakom O,
+
+57
+00:04:01.440 --> 00:04:04.880
+jeste broj studenata koji su stvarno dobili tu ocenu.
+
+58
+00:04:04.960 --> 00:04:06.400
+To su tamni stubovi.
+
+59
+00:04:08.371 --> 00:04:10.931
+Očekivana učestalost, sa oznakom E,
+
+60
+00:04:11.331 --> 00:04:15.571
+jeste broj koji bismo imali kada bi nastavnik tačno pratio pravilo.
+
+61
+00:04:15.651 --> 00:04:18.131
+To su crte iznad i ispod stubova.
+
+62
+00:04:20.088 --> 00:04:24.328
+Računa se kao ukupan broj studenata puta udeo iz pravila.
+
+63
+00:04:24.408 --> 00:04:28.808
+Za ocenu pet: sto četrdeset jedan puta nula zapeta jedan,
+
+64
+00:04:28.888 --> 00:04:31.288
+to je četrnaest zapeta jedan.
+
+65
+00:04:31.368 --> 00:04:35.768
+Dobilo ju je trideset studenata, više nego dvostruko od očekivanog.
+
+66
+00:04:37.736 --> 00:04:39.976
+Hi-kvadrat se računa ovako.
+
+67
+00:04:40.286 --> 00:04:43.806
+Za svaku ocenu oduzmemo očekivano od dobijenog,
+
+68
+00:04:43.966 --> 00:04:47.086
+razliku kvadriramo i podelimo očekivanim.
+
+69
+00:04:47.126 --> 00:04:51.486
+Tako ista razlika više znači kada je očekivana učestalost mala.
+
+70
+00:04:53.448 --> 00:04:59.448
+Saberemo članove za svih pet ocena i dobijemo hi-kvadrat: trideset pet zapeta tri
+
+71
+00:04:59.608 --> 00:05:00.168
+dva.
+
+72
+00:05:00.318 --> 00:05:03.758
+U udžbeniku piše trideset pet zapeta sedam dva,
+
+73
+00:05:03.798 --> 00:05:07.518
+jer su tamo očekivane učestalosti zaokružene na cele brojeve.
+
+74
+00:05:07.598 --> 00:05:10.478
+Džamovi računa bez zaokruživanja, kao i mi.
+
+75
+00:05:12.444 --> 00:05:15.724
+Da li je trideset pet zapeta tri dva mnogo?
+
+76
+00:05:15.804 --> 00:05:17.884
+To zavisi od broja kategorija.
+
+77
+00:05:18.004 --> 00:05:22.364
+Stepeni slobode su broj kategorija minus jedan, ovde četiri.
+
+78
+00:05:24.318 --> 00:05:29.038
+Kriva pokazuje kakav bi hi-kvadrat bio kada bi nastavnik pratio pravilo,
+
+79
+00:05:29.118 --> 00:05:31.358
+a razlike nastajale samo slučajno.
+
+80
+00:05:31.468 --> 00:05:37.108
+Vrednost veća od devet zapeta četiri devet tada se dobija u samo pet odsto uzoraka.
+
+81
+00:05:39.157 --> 00:05:43.317
+Naših trideset pet zapeta tri dva je daleko desno.
+
+82
+00:05:43.397 --> 00:05:49.077
+p-vrednost je manja od nula zapeta nula nula jedan: ocene ovog nastavnika razlikuju
+
+83
+00:05:49.117 --> 00:05:52.277
+se od pravila više nego što bi se razlikovale slučajno.
+
+84
+00:05:54.244 --> 00:05:55.604
+Gde je razlika?
+
+85
+00:05:55.764 --> 00:05:59.764
+Najveći članovi su kod ocene pet, kojih ima više od očekivanog,
+
+86
+00:05:59.924 --> 00:06:02.884
+i kod ocena tri i dva, kojih ima manje.
+
+87
+00:06:03.044 --> 00:06:06.644
+Kod ocene jedan dobijeno je skoro isto kao očekivano.
+
+88
+00:06:08.600 --> 00:06:14.120
+Hi-kvadrat test odgovara samo na pitanje da li se raspodela razlikuje od pravila.
+
+89
+00:06:14.270 --> 00:06:18.670
+Gde se razlikuje, čitamo iz tabele dobijenih i očekivanih učestalosti.
+
+90
+00:06:20.625 --> 00:06:25.825
+Hi-kvadrat sabira koliko se dobijene učestalosti razlikuju od očekivanih,
+
+91
+00:06:25.905 --> 00:06:29.985
+pri čemu svaku razliku meri u odnosu na očekivanu učestalost.
+
+92
+00:06:31.950 --> 00:06:33.310
+Vratimo se plivanju.
+
+93
+00:06:33.550 --> 00:06:38.630
+Sada imamo dve varijable sa kategorijama: metod učenja i ocenu tehnike.
+
+94
+00:06:38.910 --> 00:06:43.790
+Tabela u kojoj su redovi kategorije jedne, a kolone kategorije druge varijable,
+
+95
+00:06:43.870 --> 00:06:46.110
+zove se tabela kontingencije.
+
+96
+00:06:48.057 --> 00:06:50.457
+U svakoj ćeliji je broj učenika.
+
+97
+00:06:50.537 --> 00:06:55.017
+Na primer, petnaest učenika iz grupe deo po deo ima dobru tehniku.
+
+98
+00:06:56.979 --> 00:07:01.059
+Pitanje je da li ocena tehnike zavisi od metoda učenja.
+
+99
+00:07:03.028 --> 00:07:07.348
+Grupe nisu iste veličine, pedeset pet i pedeset dva učenika,
+
+100
+00:07:07.388 --> 00:07:10.628
+pa ne poredimo same brojeve, nego udele u grupi.
+
+101
+00:07:12.577 --> 00:07:18.257
+Dobru tehniku ima dvadeset sedam odsto učenika koji su učili deo po deo i četrdeset
+
+102
+00:07:18.337 --> 00:07:21.137
+odsto onih koji su učili celu tehniku.
+
+103
+00:07:21.217 --> 00:07:22.657
+Razlika postoji.
+
+104
+00:07:22.697 --> 00:07:25.777
+Pitanje je da li je veća od one koju bi dao slučaj.
+
+105
+00:07:27.743 --> 00:07:30.703
+Šta bismo očekivali da metod nije važan?
+
+106
+00:07:30.783 --> 00:07:35.023
+Tada bi u obe grupe bio isti udeo dobrih, srednjih i loših,
+
+107
+00:07:35.103 --> 00:07:38.303
+jednak udelu u celom uzorku od sto sedam učenika.
+
+108
+00:07:40.270 --> 00:07:45.870
+Očekivana učestalost u ćeliji zato je zbir njenog reda puta zbir njene kolone,
+
+109
+00:07:46.030 --> 00:07:47.790
+podeljeno ukupnim brojem.
+
+110
+00:07:49.741 --> 00:07:54.861
+Za grupu deo po deo i dobru tehniku: pedeset pet puta trideset šest,
+
+111
+00:07:54.941 --> 00:07:59.101
+podeljeno sa sto sedam, to je osamnaest zapeta pet nula.
+
+112
+00:07:59.181 --> 00:08:02.061
+Dobili smo petnaest, manje od očekivanog.
+
+113
+00:08:04.019 --> 00:08:07.859
+Hi-kvadrat računamo istom formulom, za svih šest ćelija,
+
+114
+00:08:07.899 --> 00:08:10.579
+i dobijamo dva zapeta tri pet.
+
+115
+00:08:10.769 --> 00:08:16.009
+Stepeni slobode su proizvod broja redova minus jedan i broja kolona minus jedan,
+
+116
+00:08:16.089 --> 00:08:16.809
+ovde dva.
+
+117
+00:08:18.760 --> 00:08:21.800
+p-vrednost je nula zapeta tri jedan.
+
+118
+00:08:21.880 --> 00:08:25.000
+Razlika između metoda mogla je nastati i slučajno.
+
+119
+00:08:26.951 --> 00:08:31.991
+Kao i kod analize varijanse: rezultat koji nije značajan ne znači da su metodi
+
+120
+00:08:32.031 --> 00:08:33.031
+jednaki.
+
+121
+00:08:33.071 --> 00:08:36.791
+Znači da ovi podaci nisu dovoljni da razliku pokažu.
+
+122
+00:08:38.747 --> 00:08:42.507
+I ovde pored p-vrednosti gledamo jačinu efekta.
+
+123
+00:08:42.547 --> 00:08:48.187
+Za tabelu kontingencije to je Cramérov V, koji ide od nula, kada povezanosti nema,
+
+124
+00:08:48.267 --> 00:08:50.827
+do jedan, kada je povezanost potpuna.
+
+125
+00:08:50.907 --> 00:08:54.827
+Ovde je nula zapeta jedan pet: povezanost je slaba.
+
+126
+00:08:56.786 --> 00:08:59.506
+Hi-kvadrat traži dovoljno podataka.
+
+127
+00:08:59.616 --> 00:09:03.096
+Udžbenik traži da ukupan broj bude najmanje dvadeset,
+
+128
+00:09:03.136 --> 00:09:06.376
+a svaka očekivana učestalost najmanje jedan.
+
+129
+00:09:06.456 --> 00:09:09.096
+Strože pravilo, koje se obično primenjuje,
+
+130
+00:09:09.216 --> 00:09:14.056
+traži i da u najmanje osamdeset odsto ćelija očekivana učestalost bude najmanje
+
+131
+00:09:14.256 --> 00:09:15.016
+pet.
+
+132
+00:09:15.056 --> 00:09:19.176
+Ovde je najmanja očekivana učestalost dvanaest zapeta jedan pet,
+
+133
+00:09:19.216 --> 00:09:20.936
+pa su ispunjena oba pravila.
+
+134
+00:09:22.887 --> 00:09:28.487
+Očekivana učestalost je ono što bismo videli kada metod ne bi bio važan; hi-kvadrat
+
+135
+00:09:28.647 --> 00:09:30.647
+meri koliko smo daleko od toga.
+
+136
+00:09:32.593 --> 00:09:34.513
+Prvi primer sa rangovima.
+
+137
+00:09:34.593 --> 00:09:39.473
+Nastavnica tenisa organizovala je turnir na lestvici za dvadeset pet početnika i
+
+138
+00:09:39.553 --> 00:09:42.353
+zatim ih rangirala po kvalitetu servisa.
+
+139
+00:09:42.393 --> 00:09:46.833
+Svaka tačka je jedan igrač: mesto na turniru i rang servisa.
+
+140
+00:09:48.804 --> 00:09:53.764
+Za povezanost dve varijable sa rangovima koristimo Spearmanov koeficijent korelacije
+
+141
+00:09:53.804 --> 00:09:55.924
+ranga, sa oznakom ro.
+
+142
+00:09:56.004 --> 00:10:00.324
+To je Pearsonova korelacija iz pete lekcije, izračunata na rangovima.
+
+143
+00:10:02.272 --> 00:10:05.232
+Ovde je ro nula zapeta osam šest,
+
+144
+00:10:05.312 --> 00:10:10.592
+a p-vrednost manja od nula zapeta nula nula jedan: ko bolje servira,
+
+145
+00:10:10.672 --> 00:10:12.352
+obično je bolje plasiran.
+
+146
+00:10:12.432 --> 00:10:17.792
+Ali, kao i kod svake korelacije, to nije dokaz da je servis uzrok boljeg plasmana.
+
+147
+00:10:19.762 --> 00:10:24.002
+Drugi primer: da li gimnastičari imaju bolju ravnotežu?
+
+148
+00:10:24.082 --> 00:10:28.722
+Ravnoteža je izmerena kod deset gimnastičara i petnaest drugih studenata,
+
+149
+00:10:28.762 --> 00:10:32.642
+a svih dvadeset pet rangirano je u jedan zajednički poredak,
+
+150
+00:10:32.762 --> 00:10:34.882
+od jedan za najbolju ravnotežu.
+
+151
+00:10:36.835 --> 00:10:41.715
+Za dve nezavisne grupe sa rangovima koristimo Mann–Whitneyjev U-test.
+
+152
+00:10:41.795 --> 00:10:46.275
+On zamenjuje t-test za nezavisne uzorke kada su podaci rangovi ili kada je
+
+153
+00:10:46.395 --> 00:10:50.915
+raspodela izrazito asimetrična, ali ne poredi aritmetičke sredine,
+
+154
+00:10:51.035 --> 00:10:54.755
+nego rangove: da li je jedna grupa češće bolje rangirana.
+
+155
+00:10:56.703 --> 00:11:02.223
+Statistika U je četrdeset osam, p-vrednost nula zapeta jedan četiri.
+
+156
+00:11:02.303 --> 00:11:06.623
+Gimnastičari su uglavnom bolje rangirani, ali razlika nije značajna.
+
+157
+00:11:08.577 --> 00:11:13.697
+Treći primer: oporavak posle rekonstrukcije prednjeg ukrštenog ligamenta.
+
+158
+00:11:13.777 --> 00:11:19.297
+Osamnaest sportista podeljeno je u tri grupe: kontrolnu, bez posebnog programa,
+
+159
+00:11:19.377 --> 00:11:23.697
+grupu sa uobičajenim programom i grupu sa ubrzanim programom.
+
+160
+00:11:23.777 --> 00:11:28.817
+Posle šest meseci tri lekara su zajedno rangirala svih osamnaest po oporavku,
+
+161
+00:11:28.937 --> 00:11:30.977
+od jedan za najbolji oporavak.
+
+162
+00:11:32.938 --> 00:11:37.498
+Za tri grupe i više sa rangovima koristimo Kruskal–Wallisov test.
+
+163
+00:11:37.738 --> 00:11:39.898
+On zamenjuje analizu varijanse.
+
+164
+00:11:41.860 --> 00:11:45.380
+Statistika H je šest zapeta devet pet,
+
+165
+00:11:45.487 --> 00:11:51.780
+p-vrednost nula zapeta nula tri jedan: rangovi oporavka nisu isti u sve tri grupe.
+
+166
+00:11:51.820 --> 00:11:55.380
+Između kojih grupa je razlika, pokazuju naknadna poređenja,
+
+167
+00:11:55.420 --> 00:11:57.540
+kao posle analize varijanse.
+
+168
+00:11:57.580 --> 00:12:03.220
+U udžbeniku piše šest zapeta sedam sedam; račun bez ispravke za jednake rangove
+
+169
+00:12:03.300 --> 00:12:08.500
+daje šest zapeta devet tri, a Džamovi, sa ispravkom za jednake rangove,
+
+170
+00:12:08.540 --> 00:12:10.500
+šest zapeta devet pet.
+
+171
+00:12:10.580 --> 00:12:12.340
+I udžbenik treba proveriti.
+
+172
+00:12:14.293 --> 00:12:17.093
+Četvrti primer znate iz sedme lekcije.
+
+173
+00:12:17.173 --> 00:12:22.613
+Deset ispitanika držalo je kontrakciju do iscrpljenosti dva puta: jednom bez sata,
+
+174
+00:12:22.653 --> 00:12:24.933
+a jednom sa satom ispred sebe.
+
+175
+00:12:25.013 --> 00:12:27.493
+Svaki stub je razlika jednog ispitanika,
+
+176
+00:12:27.573 --> 00:12:32.293
+sa satom manje bez sata; devet ih je duže izdržalo sa satom.
+
+177
+00:12:34.239 --> 00:12:40.159
+Za iste ispitanike merene dva puta koristimo Wilcoxonov test ekvivalentnih parova.
+
+178
+00:12:40.239 --> 00:12:43.119
+On zamenjuje t-test za zavisne uzorke.
+
+179
+00:12:43.199 --> 00:12:46.559
+Razlike rangiramo po veličini, bez obzira na znak,
+
+180
+00:12:46.639 --> 00:12:49.519
+a zatim sabiramo rangove pozitivnih razlika.
+
+181
+00:12:51.468 --> 00:12:56.348
+Taj zbir, statistika W, iznosi pedeset tri zapeta pet,
+
+182
+00:12:56.428 --> 00:13:00.108
+a p-vrednost nula zapeta nula nula devet.
+
+183
+00:13:00.188 --> 00:13:06.268
+Zaključak je isti kao uz t-test u sedmoj lekciji: sa satom ispitanici izdrže duže.
+
+184
+00:13:08.228 --> 00:13:11.588
+Peti primer je iz dvanaestog poglavlja udžbenika.
+
+185
+00:13:11.668 --> 00:13:16.548
+Deset biciklista vozilo je petnaest minuta na valjcima i držalo prednji točak na
+
+186
+00:13:16.588 --> 00:13:19.188
+traci širokoj desetak centimetara.
+
+187
+00:13:19.268 --> 00:13:21.348
+U trećem, šestom, devetom,
+
+188
+00:13:21.428 --> 00:13:26.068
+dvanaestom i petnaestom minutu meren je procenat vremena van trake.
+
+189
+00:13:26.148 --> 00:13:30.548
+Svaka linija je jedan biciklista: sa zamorom greška raste.
+
+190
+00:13:32.510 --> 00:13:37.710
+Za iste ispitanike merene tri ili više puta koristimo Friedmanov test.
+
+191
+00:13:37.790 --> 00:13:40.990
+On zamenjuje analizu varijanse sa ponovljenim merenjima,
+
+192
+00:13:41.150 --> 00:13:43.310
+koju ćete naći u videu osme lekcije.
+
+193
+00:13:43.790 --> 00:13:47.870
+Merenja svakog bicikliste rangiramo samo unutar tog bicikliste,
+
+194
+00:13:47.950 --> 00:13:51.390
+od jedan za najmanju grešku do pet za najveću.
+
+195
+00:13:53.344 --> 00:13:58.864
+Prosečan rang raste od jedan zapeta pet u trećem minutu do četiri zapeta četiri u
+
+196
+00:13:58.944 --> 00:14:00.064
+petnaestom.
+
+197
+00:14:00.144 --> 00:14:05.664
+Vrednost hi-kvadrata je dvadeset osam zapeta nula osam, sa četiri stepena slobode,
+
+198
+00:14:05.704 --> 00:14:11.664
+a p-vrednost je manja od nula zapeta nula nula jedan: greške se sa zamorom menjaju.
+
+199
+00:14:13.630 --> 00:14:14.430
+Da sumiramo.
+
+200
+00:14:14.880 --> 00:14:20.640
+Jedna varijabla sa kategorijama, poređena sa pravilom: hi-kvadrat test slaganja.
+
+201
+00:14:22.601 --> 00:14:28.681
+Dve varijable sa kategorijama: hi-kvadrat test nezavisnosti, u tabeli kontingencije.
+
+202
+00:14:30.635 --> 00:14:36.155
+Povezanost dve varijable sa rangovima: Spearmanov koeficijent, umesto Pearsonovog.
+
+203
+00:14:38.121 --> 00:14:44.281
+Dve grupe sa rangovima: Mann–Whitneyjev U-test, umesto t-testa za nezavisne uzorke.
+
+204
+00:14:46.233 --> 00:14:52.073
+Tri grupe i više sa rangovima: Kruskal–Wallisov test, umesto analize varijanse.
+
+205
+00:14:54.033 --> 00:15:00.353
+Isti ispitanici mereni dva puta: Wilcoxonov test, umesto t-testa za zavisne uzorke.
+
+206
+00:15:02.302 --> 00:15:06.542
+Isti ispitanici mereni tri ili više puta: Friedmanov test,
+
+207
+00:15:06.622 --> 00:15:09.742
+umesto analize varijanse sa ponovljenim merenjima.
+
+208
+00:15:11.695 --> 00:15:16.895
+Za svaki test koji poredi aritmetičke sredine postoji test koji poredi rangove.
+
+209
+00:15:18.841 --> 00:15:24.841
+U Džamoviju su oba hi-kvadrat testa na kartici Analyses, u meniju Frequencies.
+
+210
+00:15:26.797 --> 00:15:32.157
+Stavka N Outcomes je hi-kvadrat test slaganja: jedna varijabla,
+
+211
+00:15:32.237 --> 00:15:33.517
+poređena sa pravilom.
+
+212
+00:15:35.484 --> 00:15:39.244
+Stavka Independent Samples, u delu Contingency Tables,
+
+213
+00:15:39.324 --> 00:15:42.684
+jeste hi-kvadrat test u tabeli kontingencije.
+
+214
+00:15:44.642 --> 00:15:48.162
+Varijablu ocena prebacimo u polje Variable.
+
+215
+00:15:48.242 --> 00:15:52.482
+Džamovi podrazumevano očekuje isti broj studenata sa svakom ocenom,
+
+216
+00:15:52.522 --> 00:15:54.322
+a to nije pravilo katedre.
+
+217
+00:15:56.281 --> 00:16:00.441
+Zato u delu Expected Proportions upišemo odnose iz pravila,
+
+218
+00:16:00.521 --> 00:16:07.161
+od ocene jedan do ocene pet: pet, dvadeset, trideset pet, trideset i deset.
+
+219
+00:16:07.241 --> 00:16:09.481
+Džamovi ih sam pretvara u udele.
+
+220
+00:16:11.446 --> 00:16:16.166
+Rezultat je isti kao naš: hi-kvadrat trideset pet zapeta tri,
+
+221
+00:16:16.246 --> 00:16:21.526
+četiri stepena slobode, p-vrednost manja od nula zapeta nula nula jedan.
+
+222
+00:16:23.477 --> 00:16:27.317
+Za tabelu kontingencije metod prebacimo u polje Rows,
+
+223
+00:16:27.397 --> 00:16:29.957
+a ocenu tehnike u polje Columns.
+
+224
+00:16:30.037 --> 00:16:35.317
+Redosled ocena (dobra, srednja, loša) podesili smo pre toga na kartici Data.
+
+225
+00:16:37.285 --> 00:16:42.325
+Tabela χ² Tests daje hi-kvadrat dva zapeta tri pet,
+
+226
+00:16:42.365 --> 00:16:46.965
+dva stepena slobode i p-vrednost nula zapeta tri nula devet.
+
+227
+00:16:48.924 --> 00:16:54.044
+U delu Cells označimo Expected counts, a među procentima Row.
+
+228
+00:16:54.124 --> 00:16:58.764
+Tabela tada pokazuje i očekivane učestalosti i udele u svakoj grupi.
+
+229
+00:17:00.720 --> 00:17:06.240
+Očekivano za grupu deo po deo i dobru tehniku je osamnaest zapeta pet,
+
+230
+00:17:06.293 --> 00:17:11.600
+kao u našem računu, a udeli dobre tehnike u dve grupe su dvadeset sedam zapeta tri
+
+231
+00:17:11.840 --> 00:17:14.320
+i četrdeset zapeta četiri odsto.
+
+232
+00:17:16.277 --> 00:17:23.397
+Jačinu efekta dobijamo u delu Statistics, pod Nominal: označimo Phi and Cramer's V.
+
+233
+00:17:25.357 --> 00:17:30.317
+Cramérov V je nula zapeta jedan četiri osam, kao u našem računu.
+
+234
+00:17:30.344 --> 00:17:34.397
+Koeficijent fi iznad njega važi samo za tabelu dva puta dva,
+
+235
+00:17:34.437 --> 00:17:36.237
+pa ga Džamovi ovde ne računa.
+
+236
+00:17:38.197 --> 00:17:42.277
+Testovi rangova su u istim menijima kao testovi koje već znate.
+
+237
+00:17:42.357 --> 00:17:46.837
+Spearmanov koeficijent je u meniju Regression, stavka Correlation Matrix.
+
+238
+00:17:47.077 --> 00:17:50.517
+Varijable lestvica i servis prebacimo u desno polje.
+
+239
+00:17:52.475 --> 00:17:55.355
+Umesto Pearson označimo Spearman.
+
+240
+00:17:55.382 --> 00:17:58.555
+Koeficijent je nula zapeta osam šest jedan,
+
+241
+00:17:58.595 --> 00:18:02.475
+a p-vrednost manja od nula zapeta nula nula jedan.
+
+242
+00:18:04.428 --> 00:18:09.948
+Mann–Whitneyjev U-test je u meniju T-Tests, stavka Independent Samples T-Test.
+
+243
+00:18:10.428 --> 00:18:15.308
+Rang prebacimo u polje Dependent Variables, a grupu u Grouping Variable.
+
+244
+00:18:17.268 --> 00:18:20.548
+Umesto Student's označimo Mann–Whitney U.
+
+245
+00:18:21.028 --> 00:18:26.788
+Statistika U je četrdeset osam, p-vrednost nula zapeta jedan četiri četiri,
+
+246
+00:18:26.948 --> 00:18:28.548
+isto kao u našem računu.
+
+247
+00:18:30.501 --> 00:18:36.021
+Wilcoxonov test je u istom meniju, T-Tests, stavka Paired Samples T-Test.
+
+248
+00:18:36.501 --> 00:18:41.781
+Kolone sa rezultatima sa satom i bez sata prebacimo kao par u polje Paired
+
+249
+00:18:41.861 --> 00:18:42.821
+Variables.
+
+250
+00:18:44.779 --> 00:18:47.899
+Pored Student's označimo Wilcoxon rank.
+
+251
+00:18:48.139 --> 00:18:54.219
+Statistika W je pedeset tri zapeta pet, a p-vrednost nula zapeta nula nula devet,
+
+252
+00:18:54.379 --> 00:18:55.979
+isto kao u našem računu.
+
+253
+00:18:57.933 --> 00:19:03.133
+Kruskal–Wallisov test je u meniju analize varijanse, u delu Non-Parametric,
+
+254
+00:19:03.213 --> 00:19:04.133
+prva stavka.
+
+255
+00:19:04.413 --> 00:19:09.053
+Rang ide u Dependent Variables, a grupa u Grouping Variable.
+
+256
+00:19:11.009 --> 00:19:14.689
+Džamovi statistiku H označava kao hi-kvadrat,
+
+257
+00:19:14.769 --> 00:19:19.169
+jer ima približno raspodelu hi-kvadrata: šest zapeta devet pet,
+
+258
+00:19:19.249 --> 00:19:22.689
+sa ispravkom za jednake rangove, dva stepena slobode,
+
+259
+00:19:22.769 --> 00:19:25.569
+p-vrednost nula zapeta nula tri jedan.
+
+260
+00:19:27.533 --> 00:19:31.453
+Za poređenje parova označimo DSCF.
+
+261
+00:19:31.933 --> 00:19:36.813
+Razlika nije značajna ni za jedan par; najmanja p-vrednost je nula zapeta nula
+
+262
+00:19:36.893 --> 00:19:40.093
+sedam sedam, za kontrolnu i ubrzanu grupu.
+
+263
+00:19:40.173 --> 00:19:42.253
+Rangovi se razlikuju među tri grupe,
+
+264
+00:19:42.373 --> 00:19:46.973
+ali sa po šest sportista ovi podaci ne pokazuju pouzdano između kojih.
+
+265
+00:19:48.942 --> 00:19:53.342
+Friedmanov test je u meniju analize varijanse, u delu Non-Parametric,
+
+266
+00:19:53.422 --> 00:19:56.782
+stavka Repeated Measures sa oznakom Friedman.
+
+267
+00:19:56.822 --> 00:20:01.902
+Svako merenje je posebna kolona: svih pet kolona prebacimo u polje Measures.
+
+268
+00:20:03.951 --> 00:20:09.551
+Vrednost hi-kvadrata je dvadeset osam zapeta jedan, sa četiri stepena slobode,
+
+269
+00:20:09.591 --> 00:20:13.631
+a p-vrednost je manja od nula zapeta nula nula jedan.
+
+270
+00:20:15.590 --> 00:20:16.950
+Četiri poruke.
+
+271
+00:20:17.000 --> 00:20:22.920
+Prvo: kada brojimo, hi-kvadrat test poredi dobijene učestalosti sa očekivanim.
+
+272
+00:20:24.878 --> 00:20:30.158
+Drugo: očekivana učestalost je ono što bismo videli kada razlike ne bi bilo,
+
+273
+00:20:30.238 --> 00:20:34.318
+kada bi se ocene držale pravila ili kada metod ne bi bio važan.
+
+274
+00:20:36.282 --> 00:20:38.762
+Treće: kada su podaci rangovi,
+
+275
+00:20:38.802 --> 00:20:44.042
+za svaki test koji poredi aritmetičke sredine postoji test koji poredi rangove.
+
+276
+00:20:45.988 --> 00:20:51.668
+I četvrto: u Džamoviju su ti testovi u istim menijima kao testovi koje znate; samo
+
+277
+00:20:51.748 --> 00:20:53.428
+označimo drugu opciju.
+
+278
+00:20:53.508 --> 00:20:56.068
+Na vežbi ćete ih raditi na novim podacima.
