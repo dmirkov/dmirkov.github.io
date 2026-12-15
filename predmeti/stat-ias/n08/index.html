@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Analiza varijanse (ANOVA) · Uvod u statistiku u fizičkom vaspitanju i sportu · lokalni predlog</title>
-<meta name="description" content="Analiza varijanse (ANOVA). Vežba 8: uputstvo, podaci i video uputstvo za rad u Džamoviju..">
+<meta name="description" content="Može li ista norma za skok udalj iz mesta da važi za sve učenike od prvog do četvrtog razreda? Kada se porede tri grupe ili više njih, niz t-testova povećava verovatnoću da se bar jedna razlika proglasi značajnom i kada je u populaciji nema; zato se umesto njih radi jedna analiza varijanse. Lekcija objašnjava šta poredi F-odnos, kako eta kvadrat, mera jačine efekta, pokazuje koliko su razlike velike, kako naknadna poređenja pokazuju koje se grupe razlikuju i zašto rezultat koji nije značajan ne znači da razlike nema. Sedmi deo uvodi analizu varijanse sa ponovljenim merenjima i uslov sferičnosti, na primeru istih biciklista izmerenih pet puta tokom vožnje, iz udžbenika Weira i Vincenta (2021). Na kraju: kako se obe analize rade u Džamoviju.">
 <link rel="stylesheet" href="../../../style.css">
 <link rel="stylesheet" href="../../../teaching.css">
 <link rel="stylesheet" href="../../../design-system.css" data-design-system="v1"><link rel="stylesheet" href="../../../layout-system.css" data-layout-system="v1"><script src="../../../layout-system.js" defer data-layout-system="v1"></script></head>
@@ -13,37 +13,65 @@
 <a class="skip" href="#sadrzaj">Pređi na sadržaj</a><header class="header wrap"><a class="identity" href="../../../sr/index.html">Dragan Mirkov</a><nav aria-label="Glavna navigacija"><a href="../../../nastava/index.html">Nastava</a><a href="../../../nauka/index.html">Nauka</a><a href="../../../savetovanje/index.html">Savetovanje</a><a href="../../../o-meni/index.html">O meni</a><a class="language" href="../../../index.html" hreflang="en" lang="en">English</a></nav></header><nav class="subject-switch wrap" aria-label="Predmeti"><a href="../../oit/index.html"><span class="nz">Informacione tehnologije</span><span class="nv">osnovne i integrisane</span></a><a href="../index.html" aria-current="page"><span class="nz">Uvod u statistiku</span><span class="nv">integrisane</span></a><a href="../../isfvsp/index.html"><span class="nz">Informacioni sistemi</span><span class="nv">master</span></a><a href="../../stat-das/index.html"><span class="nz">Statistika</span><span class="nv">doktorske</span></a><a href="../../prikupljanje-podataka/index.html"><span class="nz">Prikupljanje podataka</span><span class="nv">doktorske</span></a><a href="../../ossi/index.html"><span class="nz">IT i statistika za trenere</span><span class="nv">stručno osposobljavanje</span></a></nav><nav class="breadcrumbs wrap" aria-label="Putanja stranice"><a href="../../../sr/index.html">Početna</a><span class="sep">›</span><a href="../../../nastava/index.html">Nastava</a><span class="sep">›</span><a href="../index.html">Uvod u statistiku u fizičkom vaspitanju i sportu</a><span class="sep">›</span><span>Lekcija 8</span></nav>
 <main id="sadrzaj" class="wrap lesson-page">
 <h1 class="lek ds-title">Analiza varijanse (ANOVA)</h1>
-<p class="napomena ds-meta">Vežba 8: uputstvo, podaci i video uputstvo za rad u Džamoviju (Jamovi).</p>
+<p class="istaknut ds-lead">Može li ista norma za skok udalj iz mesta da važi za sve učenike od prvog do četvrtog razreda? Kada se porede tri grupe ili više njih, niz t-testova povećava verovatnoću da se bar jedna razlika proglasi značajnom i kada je u populaciji nema; zato se umesto njih radi jedna analiza varijanse. Lekcija objašnjava šta poredi F-odnos, kako eta kvadrat, mera jačine efekta, pokazuje koliko su razlike velike, kako naknadna poređenja pokazuju koje se grupe razlikuju i zašto rezultat koji nije značajan ne znači da razlike nema. Sedmi deo uvodi analizu varijanse sa ponovljenim merenjima i uslov sferičnosti, na primeru istih biciklista izmerenih pet puta tokom vožnje, iz udžbenika Weira i Vincenta (2021). Na kraju: kako se obe analize rade u Džamoviju (Jamovi).</p>
 <div class="lesson-layout">
-<aside class="lesson-side"><nav class="section-nav" aria-label="Odeljci lekcije"><a href="#odeljak-1">Video uputstvo</a><a href="#odeljak-2">Materijal</a></nav></aside><div class="lesson-content">
-<section class="lesson-section" id="odeljak-1"><h2 class="ds-section-title">Video uputstvo</h2>
-<h3 class="ds-subheading">Vežba 8 u Džamoviju (bez naracije, 5:13)</h3>
-<video controls preload="metadata" poster="naslov.jpg" src="https://video.draganmirkov.com/predmeti/stat-ias/n08/STAT_IAS_N08_Vezba_Jamovi_Video_SR.mp4"></video>
-</section><section class="lesson-section" id="odeljak-2"><h2 class="ds-section-title">Materijal</h2>
+<aside class="lesson-side"><section class="lesson-section" id="odeljak-1"><details class="layout-outcomes" open="open"><summary><h2 class="ds-note-title">Posle ovog časa treba da znate</h2>
+</summary><ul>
+<li>zašto jedna analiza varijanse, a ne niz t-testova</li>
+<li>šta poredi F-odnos</li>
+<li>tri odgovora: da li, koliko, koje</li>
+<li>zašto „nije značajno“ ne znači „nema razlike“</li>
+<li>kada analiza varijanse sa ponovljenim merenjima</li>
+</ul>
+</details></section><nav class="section-nav" aria-label="Odeljci lekcije"><a href="#odeljak-2">Predavanje</a><a href="#odeljak-3">Vežba</a><a href="#odeljak-4">Dodatni materijal</a><a href="#odeljak-5">Literatura</a></nav></aside><div class="lesson-content">
+<section class="lesson-section" id="odeljak-2"><h2 class="ds-section-title">Predavanje</h2>
+<video id="v-pred" controls preload="metadata" poster="naslov.jpg"><source src="https://video.draganmirkov.com/predmeti/stat-ias/n08/STAT_IAS_N08_Video_SR.mp4" type="video/mp4"></source></video>
 <ul class="fajlovi">
 <li>
-<a href="STAT_IAS_N08_Exercise_SR.pdf" target="_blank" rel="noopener">Uputstvo za vežbu 8 (PDF)</a> <span class="vel ds-meta">PDF, 61 kB · <a href="STAT_IAS_N08_Exercise_SR.pdf" download>sačuvaj na računaru</a></span>
+<a href="https://video.draganmirkov.com/predmeti/stat-ias/n08/STAT_IAS_N08_Video_SR.mp4" download>Video predavanja</a> <span class="vel ds-meta">MP4, 20,0 MB</span>
 </li>
 <li>
-<a href="STAT_IAS_N08_Exercise_SR.docx" download>Uputstvo za vežbu 8 (Word)</a> <span class="vel ds-meta">Vord (Word), 28 kB</span>
+<a href="STAT_IAS_N08_Prezentacija_SR.pdf" target="_blank" rel="noopener">Slajdovi predavanja</a> <span class="vel ds-meta">PDF, 2,1 MB · <a href="STAT_IAS_N08_Prezentacija_SR.pdf" download>sačuvaj na računaru</a></span>
+</li>
+</ul>
+</section><section class="lesson-section" id="odeljak-3"><h2 class="ds-section-title">Vežba</h2>
+<h3 class="ds-subheading">Vežba 8 u Džamoviju (bez naracije, 5:13)</h3>
+<video id="v-vezba-0" controls preload="metadata"><source src="https://video.draganmirkov.com/predmeti/stat-ias/n08/STAT_IAS_N08_Vezba_Jamovi_Video_SR.mp4" type="video/mp4"></source></video>
+<ul class="fajlovi">
+<li>
+<a href="STAT_IAS_N08_Exercise_SR.pdf" target="_blank" rel="noopener">Zadatak vežbe</a> <span class="vel ds-meta">PDF, 84 kB · <a href="STAT_IAS_N08_Exercise_SR.pdf" download>sačuvaj na računaru</a></span>
 </li>
 <li>
-<a href="STAT_IAS_N08_Vezba_ANOVA_SR.xlsx" download>Podaci za primer analize varijanse (xlsx)</a> <span class="vel ds-meta">Eksel (Excel), 6 kB</span>
+<a href="STAT_IAS_N08_Vezba_ANOVA_SR.xlsx" download>Podaci: STAT_IAS_N08_Vezba_ANOVA_SR.xlsx</a> <span class="vel ds-meta">Eksel (Excel), 6 kB</span>
 </li>
 <li>
-<a href="STAT_IAS_N08_Vezba_Kodiranje_SR.xlsx" download>Podaci za primer kodiranja grupa (xlsx)</a> <span class="vel ds-meta">Eksel, 6 kB</span>
+<a href="STAT_IAS_N08_Vezba_Kodiranje_SR.xlsx" download>Podaci: STAT_IAS_N08_Vezba_Kodiranje_SR.xlsx</a> <span class="vel ds-meta">Eksel, 6 kB</span>
 </li>
 <li>
-<a href="STAT_IAS_N08_Vezba_ANOVA_SR.csv" download>Podaci za primer analize varijanse (CSV)</a> <span class="vel ds-meta">CSV, 1 kB</span>
+<a href="STAT_IAS_N08_Vezba_ANOVA_SR.csv" download>Podaci: STAT_IAS_N08_Vezba_ANOVA_SR.csv</a> <span class="vel ds-meta">CSV, 1 kB</span>
 </li>
 <li>
-<a href="STAT_IAS_N08_Vezba_Kodiranje_SR.csv" download>Podaci za primer kodiranja grupa (CSV)</a> <span class="vel ds-meta">CSV, 1 kB</span>
+<a href="STAT_IAS_N08_Vezba_Kodiranje_SR.csv" download>Podaci: STAT_IAS_N08_Vezba_Kodiranje_SR.csv</a> <span class="vel ds-meta">CSV, 1 kB</span>
 </li>
+<li>
+<a href="https://video.draganmirkov.com/predmeti/stat-ias/n08/STAT_IAS_N08_Vezba_Jamovi_Video_SR.mp4" download>Video: Vežba 8 u Džamoviju (bez naracije, 5:13)</a> <span class="vel ds-meta">MP4, 3,3 MB</span>
+</li>
+</ul>
+</section><section class="lesson-section" id="odeljak-4"><h2 class="ds-section-title">Dodatni materijal</h2>
+<ul class="linkovi">
+<li><a href="https://docs.jamovi.org/analyses/jg_31_unianova.html" target="_blank" rel="noopener">Analiza varijanse sa jednim faktorom u Džamoviju (dokumentacija, na engleskom)</a></li>
+<li><a href="https://docs.jamovi.org/analyses/jg_33_anova-rm.html" target="_blank" rel="noopener">Analiza varijanse sa ponovljenim merenjima u Džamoviju (dokumentacija, na engleskom)</a></li>
+</ul>
+</section><section class="lesson-section" id="odeljak-5"><h2 class="ds-section-title">Literatura</h2>
+<ul class="lit">
+<li class="ds-reference">Quantitative Methods. (2025). <i>UCENICI</i> [Skup podataka]. GitHub. Preuzeto 30. novembra 2026. sa https://github.com/Quantitative-Methods/Data</li>
+<li class="ds-reference">The jamovi project. (2026). <i>jamovi</i> (Version 2.7) [Computer software]. https://www.jamovi.org</li>
+<li class="ds-reference">Weir, J. P., &amp; Vincent, W. J. (2021). <i>Statistics in kinesiology</i> (5th ed., Chapter 12). Human Kinetics. https://us.humankinetics.com/products/statistics-in-kinesiology-5th-edition-with-web-resource</li>
 </ul>
 </section>
 </div>
 </div>
-<nav class="susedi"><span><a href="../n07/index.html">← Lekcija 7: t-test</a></span><span><a href="../index.html">Sve lekcije</a></span><span></span></nav>
+<nav class="susedi"><span><a href="../n07/index.html">← Lekcija 7: t-test</a></span><span><a href="../index.html">Sve lekcije</a></span><span><a href="../n09/index.html">Lekcija 9: Hi-kvadrat test i testovi rangova →</a></span></nav>
 </main>
 <footer class="footer wrap source-footer">
 <p>Kontakt: <a href="mailto:dragan.mirkov@fsfv.bg.ac.rs">dragan.mirkov@fsfv.bg.ac.rs</a></p>

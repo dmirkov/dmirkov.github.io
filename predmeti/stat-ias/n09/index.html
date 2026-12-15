@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Hi-kvadrat test i testovi rangova · Uvod u statistiku u fizičkom vaspitanju i sportu · lokalni predlog</title>
+<meta name="description" content="Koji od dva metoda učenja kraula daje više učenika sa dobrom tehnikom, ako se tehnika ocenjuje kao dobra, srednja ili loša? Kada podatke ne merimo, nego ih brojimo po kategorijama ili rangiramo, aritmetička sredina ih ne opisuje dobro, pa t-test i analiza varijanse nisu pravi izbor. Lekcija objašnjava hi-kvadrat test, koji poredi dobijene i očekivane učestalosti, prvo za jednu varijablu, a zatim za dve, u tabeli kontingencije. Potom prikazuje postupke sa rangovima koji zamenjuju korelaciju, t-test i analizu varijanse iz ranijih lekcija: Spearmanov koeficijent korelacije ranga i Mann–Whitneyjev, Wilcoxonov, Kruskal–Wallisov i Friedmanov test. Primeri su iz udžbenika Weira i Vincenta (2021). Na kraju: kako se ovi testovi rade u Džamoviju.">
+<link rel="stylesheet" href="../../../style.css">
+<link rel="stylesheet" href="../../../teaching.css">
+<link rel="stylesheet" href="../../../design-system.css" data-design-system="v1"><link rel="stylesheet" href="../../../layout-system.css" data-layout-system="v1"><script src="../../../layout-system.js" defer data-layout-system="v1"></script></head>
+<body class="design-system" data-template="lesson">
+<a class="skip" href="#sadrzaj">Pređi na sadržaj</a><header class="header wrap"><a class="identity" href="../../../sr/index.html">Dragan Mirkov</a><nav aria-label="Glavna navigacija"><a href="../../../nastava/index.html">Nastava</a><a href="../../../nauka/index.html">Nauka</a><a href="../../../savetovanje/index.html">Savetovanje</a><a href="../../../o-meni/index.html">O meni</a><a class="language" href="../../../index.html" hreflang="en" lang="en">English</a></nav></header><nav class="subject-switch wrap" aria-label="Predmeti"><a href="../../oit/index.html"><span class="nz">Informacione tehnologije</span><span class="nv">osnovne i integrisane</span></a><a href="../index.html" aria-current="page"><span class="nz">Uvod u statistiku</span><span class="nv">integrisane</span></a><a href="../../isfvsp/index.html"><span class="nz">Informacioni sistemi</span><span class="nv">master</span></a><a href="../../stat-das/index.html"><span class="nz">Statistika</span><span class="nv">doktorske</span></a><a href="../../prikupljanje-podataka/index.html"><span class="nz">Prikupljanje podataka</span><span class="nv">doktorske</span></a><a href="../../ossi/index.html"><span class="nz">IT i statistika za trenere</span><span class="nv">stručno osposobljavanje</span></a></nav><nav class="breadcrumbs wrap" aria-label="Putanja stranice"><a href="../../../sr/index.html">Početna</a><span class="sep">›</span><a href="../../../nastava/index.html">Nastava</a><span class="sep">›</span><a href="../index.html">Uvod u statistiku u fizičkom vaspitanju i sportu</a><span class="sep">›</span><span>Lekcija 9</span></nav>
+<main id="sadrzaj" class="wrap lesson-page">
+<h1 class="lek ds-title">Hi-kvadrat test i testovi rangova</h1>
+<p class="istaknut ds-lead">Koji od dva metoda učenja kraula daje više učenika sa dobrom tehnikom, ako se tehnika ocenjuje kao dobra, srednja ili loša? Kada podatke ne merimo, nego ih brojimo po kategorijama ili rangiramo, aritmetička sredina ih ne opisuje dobro, pa t-test i analiza varijanse nisu pravi izbor. Lekcija objašnjava hi-kvadrat test, koji poredi dobijene i očekivane učestalosti, prvo za jednu varijablu, a zatim za dve, u tabeli kontingencije. Potom prikazuje postupke sa rangovima koji zamenjuju korelaciju, t-test i analizu varijanse iz ranijih lekcija: Spearmanov koeficijent korelacije ranga i Mann–Whitneyjev, Wilcoxonov, Kruskal–Wallisov i Friedmanov test. Primeri su iz udžbenika Weira i Vincenta (2021). Na kraju: kako se ovi testovi rade u Džamoviju (Jamovi).</p>
+<div class="lesson-layout">
+<aside class="lesson-side"><section class="lesson-section" id="odeljak-1"><details class="layout-outcomes" open="open"><summary><h2 class="ds-note-title">Posle ovog časa treba da znate</h2>
+</summary><ul>
+<li>kada brojimo, a kada rangiramo umesto da merimo</li>
+<li>šta poredi hi-kvadrat test</li>
+<li>kako se računa očekivana učestalost</li>
+<li>koji test rangova zamenjuje test koji već znate</li>
+</ul>
+</details></section><nav class="section-nav" aria-label="Odeljci lekcije"><a href="#odeljak-2">Predavanje</a><a href="#odeljak-3">Literatura</a></nav></aside><div class="lesson-content">
+<section class="lesson-section" id="odeljak-2"><h2 class="ds-section-title">Predavanje</h2>
+<video id="v-pred" controls preload="metadata" poster="naslov.jpg"><source src="https://video.draganmirkov.com/predmeti/stat-ias/n09/STAT_IAS_N09_Video_SR.mp4" type="video/mp4"></source></video>
+<ul class="fajlovi">
+<li>
+<a href="https://video.draganmirkov.com/predmeti/stat-ias/n09/STAT_IAS_N09_Video_SR.mp4" download>Video predavanja</a> <span class="vel ds-meta">MP4, 23,5 MB</span>
+</li>
+<li>
+<a href="STAT_IAS_N09_Prezentacija_SR.pdf" target="_blank" rel="noopener">Slajdovi predavanja</a> <span class="vel ds-meta">PDF, 2,2 MB · <a href="STAT_IAS_N09_Prezentacija_SR.pdf" download>sačuvaj na računaru</a></span>
+</li>
+</ul>
+</section><section class="lesson-section" id="odeljak-3"><h2 class="ds-section-title">Literatura</h2>
+<ul class="lit">
+<li class="ds-reference">Weir, J. P., &amp; Vincent, W. J. (2021). <i>Statistics in kinesiology</i> (5th ed., Chapters 12 and 16). Human Kinetics. https://us.humankinetics.com/products/statistics-in-kinesiology-5th-edition-with-web-resource</li>
+<li class="ds-reference">Cochran, W. G. (1954). Some methods for strengthening the common χ² tests. <i>Biometrics, 10</i>(4), 417–451. https://doi.org/10.2307/3001616</li>
+<li class="ds-reference">The jamovi project. (2026). <i>jamovi</i> (Version 2.7) [Computer software]. https://www.jamovi.org</li>
+</ul>
+</section>
+</div>
+</div>
+<nav class="susedi"><span><a href="../n08/index.html">← Lekcija 8: Analiza varijanse (ANOVA)</a></span><span><a href="../index.html">Sve lekcije</a></span><span></span></nav>
+</main>
+<footer class="footer wrap source-footer">
+<p>Kontakt: <a href="mailto:dragan.mirkov@fsfv.bg.ac.rs">dragan.mirkov@fsfv.bg.ac.rs</a></p>
+<p>Materijali: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.sr-Latn" rel="license">CC BY-NC-SA 4.0</a>. Materijali smeju da se koriste, dele i prerađuju uz navođenje autora, samo u nekomercijalne svrhe i pod istom licencom.</p>
+<details class="layout-footer-note"><summary>Upotreba veštačke inteligencije:</summary><p> autor je vodio izradu sajta i materijala od ideje do gotovog sadržaja — osmislio ih je, postavio pravila pisanja i upotrebe jezika i proverio svaki deo. Kao pomoć su korišćeni Claude Code (Anthropic) i Codex (OpenAI), asistenti zasnovani na veštačkoj inteligenciji: za pisanje programa kojima su napravljeni sajt, slajdovi, slike i dokumenti, za predloge teksta i za jezičku proveru po pravilima autora. Za sadržaj odgovara autor. Napomena se odnosi na sajt i na materijale izrađene od 2026. godine.</p>
+</details></footer>
+<script src="../../../lesson.js" defer></script>
+</body>
+</html>
